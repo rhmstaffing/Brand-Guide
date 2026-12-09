@@ -152,6 +152,7 @@ All uploaded to this project (originals in `uploads/`):
 - `assets/icons/brand/`: 32 RHM brand icons, 4 styles x 4 colors, 128px PNG (see ICONOGRAPHY)
 - `guidelines/`: specimen cards (colors, type, spacing, brand, content) + `audiences.md` persona messaging guide
 - `templates/client-one-pager/`: letter-size client one-pager for AEs, persona switch in Tweaks
+- `templates/graphics/`: 170 RHM-branded stock templates (4 presentation decks, 5 infographic sets, 9 poster sets) as PNG/JPG images + vector PDFs. Open `templates/graphics/index.html` to browse; see its `README.md` for rules (replace lorem ipsum, keep logo as placed, RHM internal use only)
 - `components/`: React primitives (below)
 - `ui_kits/website/`: marketing site click-through
 - `SKILL.md`: agent skill entry
