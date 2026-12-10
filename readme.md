@@ -145,7 +145,7 @@ All uploaded to this project (originals in `uploads/`):
 - `assets/motion/line-wave.js`: `<rhm-line-wave>` animated line ribbon (signature loop)
 - `tokens/effects.css`: parallelogram clips, edge-fade masks, loop keyframes + utility classes
 - `assets/logo/`: `rhm-horizontal-blue.png`, `rhm-horizontal-white.png`
-- `assets/backgrounds/`: grain (navy-sky, cyan-streak, cobalt-glow, cream-wave, midnight-arc, midnight-streak), glass (glass-texture, fluted-glass), fluid (blue-wave, blue-violet), soft blobs (blue, cyan)
+- `assets/backgrounds/`: grain (navy-sky, cyan-streak, cobalt-glow, cream-wave, midnight-arc, midnight-streak, blue-streak, midnight-beam), glass (glass-texture, fluted-glass, stacked-plates, ring, circles-dark, circles-light, panels-light, panes-dark, grid-light, diagonal-bars), fluid (blue-wave, blue-violet, liquid-glass, blue-swirl, sky-wave), fluted (blue-glow, wave-line), soft blobs (blue, cyan). Files are in `backgrounds/`
 - `assets/lines/`: wave-blue-01..03, wave-cyan-01, wave-black-01, wave-white-01..06, wave-white-wide-01..02
 - `assets/reference/`: original palette sheet
 - `assets/icons/brand/`: 32 RHM brand icons, 4 styles x 4 colors, 128px PNG (see ICONOGRAPHY)
