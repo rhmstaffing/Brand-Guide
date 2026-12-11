@@ -145,7 +145,7 @@ All uploaded to this project (originals in `uploads/`):
 - `fonts/`: RHM_Title, RHM Subtitle (regular + italic), Josefin Sans, Google Sans (TTF)
 - `assets/motion/line-wave.js`: `<rhm-line-wave>` animated line ribbon (signature loop)
 - `tokens/effects.css`: parallelogram clips, edge-fade masks, loop keyframes + utility classes
-- `logo/`: full logo in Solid Blue (navy), Solid Blue on white, Dark Navy, Black and White, plus the Illustrator source `RHM_Staffing_Solutions_Horizontal_Logo.ai`. `logo/icon/`: the RHM icon (mark only) in Solid Blue, Dark Navy and White. See `logo/README.md` for which to use where
+- `logo/`: horizontal logo (main) `rhm-horizontal-blue.png`, `rhm-horizontal-white.png`; stacked logo (secondary) in Solid Blue, Solid Blue on white, Dark Navy, Black and White, plus the Illustrator source `RHM_Staffing_Solutions_Horizontal_Logo.ai`. `logo/icon/`: the RHM icon (mark only), used only where the full logo is too small to read. See `logo/README.md` for which to use where
 - `assets/backgrounds/`: grain (navy-sky, cyan-streak, cobalt-glow, cream-wave, midnight-arc, midnight-streak, blue-streak, midnight-beam), glass (glass-texture, fluted-glass, stacked-plates, ring, circles-dark, circles-light, panels-light, panes-dark, grid-light, diagonal-bars), fluid (blue-wave, blue-violet, liquid-glass, blue-swirl, sky-wave), fluted (blue-glow, wave-line), soft blobs (blue, cyan). Files are in `backgrounds/`
 - `assets/lines/`: wave-blue-01..03, wave-cyan-01, wave-black-01, wave-white-01..06, wave-white-wide-01..02
 - `assets/reference/`: original palette sheet

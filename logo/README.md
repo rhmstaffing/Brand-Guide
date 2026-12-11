@@ -1,22 +1,30 @@
 # RHM logos
 
-Full logo (RHM mark + STAFFING SOLUTIONS) and the RHM icon (mark only). The logo must always be correct: never recolor, stretch, crop or redraw it.
+Three versions, in this order of use. The logo must always be correct: never recolor, stretch, crop or redraw it.
 
-## Full logo
+1. **Horizontal logo (main).** RHM mark and STAFFING SOLUTIONS on one line. Use it first, everywhere it fits.
+2. **Stacked logo (secondary).** STAFFING SOLUTIONS under the RHM mark. Use it when the space is too narrow or too square for the horizontal logo.
+3. **RHM icon.** The mark only. Use it only where the full logo is too small to read: app icons, social profile pictures, favicons, watermarks.
+
+## Horizontal logo (main)
 
 | File | Color | Use on |
 |---|---|---|
-| `rhm-logo-solid-blue.png` | Navy `#02195C`, transparent | White and light backgrounds. Default choice. |
+| `rhm-horizontal-blue.png` | Navy `#02195C`, transparent | White and light backgrounds. Default choice. |
+| `rhm-horizontal-white.png` | White, transparent | Navy, ink, blue and photo backgrounds |
+
+## Stacked logo (secondary)
+
+| File | Color | Use on |
+|---|---|---|
+| `rhm-logo-solid-blue.png` | Navy `#02195C`, transparent | White and light backgrounds |
 | `rhm-logo-solid-blue-white-background.png` | Navy on white with padding | Places that need a solid white box (email, Office files, forms) |
 | `rhm-logo-dark-navy.png` | Ink `#060F1A`, transparent | Light backgrounds when you want a darker mark |
-| `rhm-logo-black.png` | Black, transparent | One-color print and fax only |
+| `rhm-logo-black.png` | Black, transparent | One-color print only |
 | `rhm-logo-white.png` | White, transparent | Navy, ink, blue and photo backgrounds |
-| `rhm-horizontal-blue.png`, `rhm-horizontal-white.png` | Original website versions | Kept for existing pages |
 | `RHM_Staffing_Solutions_Horizontal_Logo.ai` | Vector source | Open in Illustrator for print or resizing |
 
 ## RHM icon (mark only)
-
-Use the icon where the full logo is too small to read: app icons, social profile pictures, favicons, watermarks and slide footers.
 
 | File | Color | Use on |
 |---|---|---|
