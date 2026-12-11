@@ -1351,6 +1351,610 @@
      "ratio": 1.778
     }
    ]
+  },
+  "deck-comparison": {
+   "title": "Comparison deck (Figma Slides)",
+   "kind": "presentations",
+   "format": "figma-slides",
+   "count": 20,
+   "figma": "https://www.figma.com/slides/kUNuzkVHZOaxOvhwLmPGTg",
+   "source": "AdobeStock_2205877837.indt",
+   "adobe_stock_id": "2205877837",
+   "items": [
+    {
+     "name": "deck-comparison-01",
+     "image": "presentations/deck-comparison/deck-comparison-01.png",
+     "thumb": "presentations/deck-comparison/thumbs/deck-comparison-01.jpg",
+     "figma": "https://www.figma.com/slides/kUNuzkVHZOaxOvhwLmPGTg",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-comparison-02",
+     "image": "presentations/deck-comparison/deck-comparison-02.png",
+     "thumb": "presentations/deck-comparison/thumbs/deck-comparison-02.jpg",
+     "figma": "https://www.figma.com/slides/kUNuzkVHZOaxOvhwLmPGTg",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-comparison-03",
+     "image": "presentations/deck-comparison/deck-comparison-03.png",
+     "thumb": "presentations/deck-comparison/thumbs/deck-comparison-03.jpg",
+     "figma": "https://www.figma.com/slides/kUNuzkVHZOaxOvhwLmPGTg",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-comparison-04",
+     "image": "presentations/deck-comparison/deck-comparison-04.png",
+     "thumb": "presentations/deck-comparison/thumbs/deck-comparison-04.jpg",
+     "figma": "https://www.figma.com/slides/kUNuzkVHZOaxOvhwLmPGTg",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-comparison-05",
+     "image": "presentations/deck-comparison/deck-comparison-05.png",
+     "thumb": "presentations/deck-comparison/thumbs/deck-comparison-05.jpg",
+     "figma": "https://www.figma.com/slides/kUNuzkVHZOaxOvhwLmPGTg",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-comparison-06",
+     "image": "presentations/deck-comparison/deck-comparison-06.png",
+     "thumb": "presentations/deck-comparison/thumbs/deck-comparison-06.jpg",
+     "figma": "https://www.figma.com/slides/kUNuzkVHZOaxOvhwLmPGTg",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-comparison-07",
+     "image": "presentations/deck-comparison/deck-comparison-07.png",
+     "thumb": "presentations/deck-comparison/thumbs/deck-comparison-07.jpg",
+     "figma": "https://www.figma.com/slides/kUNuzkVHZOaxOvhwLmPGTg",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-comparison-08",
+     "image": "presentations/deck-comparison/deck-comparison-08.png",
+     "thumb": "presentations/deck-comparison/thumbs/deck-comparison-08.jpg",
+     "figma": "https://www.figma.com/slides/kUNuzkVHZOaxOvhwLmPGTg",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-comparison-09",
+     "image": "presentations/deck-comparison/deck-comparison-09.png",
+     "thumb": "presentations/deck-comparison/thumbs/deck-comparison-09.jpg",
+     "figma": "https://www.figma.com/slides/kUNuzkVHZOaxOvhwLmPGTg",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-comparison-10",
+     "image": "presentations/deck-comparison/deck-comparison-10.png",
+     "thumb": "presentations/deck-comparison/thumbs/deck-comparison-10.jpg",
+     "figma": "https://www.figma.com/slides/kUNuzkVHZOaxOvhwLmPGTg",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-comparison-11",
+     "image": "presentations/deck-comparison/deck-comparison-11.png",
+     "thumb": "presentations/deck-comparison/thumbs/deck-comparison-11.jpg",
+     "figma": "https://www.figma.com/slides/kUNuzkVHZOaxOvhwLmPGTg",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-comparison-12",
+     "image": "presentations/deck-comparison/deck-comparison-12.png",
+     "thumb": "presentations/deck-comparison/thumbs/deck-comparison-12.jpg",
+     "figma": "https://www.figma.com/slides/kUNuzkVHZOaxOvhwLmPGTg",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-comparison-13",
+     "image": "presentations/deck-comparison/deck-comparison-13.png",
+     "thumb": "presentations/deck-comparison/thumbs/deck-comparison-13.jpg",
+     "figma": "https://www.figma.com/slides/kUNuzkVHZOaxOvhwLmPGTg",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-comparison-14",
+     "image": "presentations/deck-comparison/deck-comparison-14.png",
+     "thumb": "presentations/deck-comparison/thumbs/deck-comparison-14.jpg",
+     "figma": "https://www.figma.com/slides/kUNuzkVHZOaxOvhwLmPGTg",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-comparison-15",
+     "image": "presentations/deck-comparison/deck-comparison-15.png",
+     "thumb": "presentations/deck-comparison/thumbs/deck-comparison-15.jpg",
+     "figma": "https://www.figma.com/slides/kUNuzkVHZOaxOvhwLmPGTg",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-comparison-16",
+     "image": "presentations/deck-comparison/deck-comparison-16.png",
+     "thumb": "presentations/deck-comparison/thumbs/deck-comparison-16.jpg",
+     "figma": "https://www.figma.com/slides/kUNuzkVHZOaxOvhwLmPGTg",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-comparison-17",
+     "image": "presentations/deck-comparison/deck-comparison-17.png",
+     "thumb": "presentations/deck-comparison/thumbs/deck-comparison-17.jpg",
+     "figma": "https://www.figma.com/slides/kUNuzkVHZOaxOvhwLmPGTg",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-comparison-18",
+     "image": "presentations/deck-comparison/deck-comparison-18.png",
+     "thumb": "presentations/deck-comparison/thumbs/deck-comparison-18.jpg",
+     "figma": "https://www.figma.com/slides/kUNuzkVHZOaxOvhwLmPGTg",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-comparison-19",
+     "image": "presentations/deck-comparison/deck-comparison-19.png",
+     "thumb": "presentations/deck-comparison/thumbs/deck-comparison-19.jpg",
+     "figma": "https://www.figma.com/slides/kUNuzkVHZOaxOvhwLmPGTg",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-comparison-20",
+     "image": "presentations/deck-comparison/deck-comparison-20.png",
+     "thumb": "presentations/deck-comparison/thumbs/deck-comparison-20.jpg",
+     "figma": "https://www.figma.com/slides/kUNuzkVHZOaxOvhwLmPGTg",
+     "ratio": 1.778
+    }
+   ]
+  },
+  "deck-agriculture": {
+   "title": "Agriculture deck, Template-000 (Figma Slides)",
+   "kind": "presentations",
+   "format": "figma-slides",
+   "count": 20,
+   "figma": "https://www.figma.com/slides/HUIuPd1RrNzklpIu1BXpPA",
+   "source": "AdobeStock_2164548990.indt",
+   "adobe_stock_id": "2164548990",
+   "items": [
+    {
+     "name": "deck-agriculture-01",
+     "image": "presentations/deck-agriculture/deck-agriculture-01.png",
+     "thumb": "presentations/deck-agriculture/thumbs/deck-agriculture-01.jpg",
+     "figma": "https://www.figma.com/slides/HUIuPd1RrNzklpIu1BXpPA",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-agriculture-02",
+     "image": "presentations/deck-agriculture/deck-agriculture-02.png",
+     "thumb": "presentations/deck-agriculture/thumbs/deck-agriculture-02.jpg",
+     "figma": "https://www.figma.com/slides/HUIuPd1RrNzklpIu1BXpPA",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-agriculture-03",
+     "image": "presentations/deck-agriculture/deck-agriculture-03.png",
+     "thumb": "presentations/deck-agriculture/thumbs/deck-agriculture-03.jpg",
+     "figma": "https://www.figma.com/slides/HUIuPd1RrNzklpIu1BXpPA",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-agriculture-04",
+     "image": "presentations/deck-agriculture/deck-agriculture-04.png",
+     "thumb": "presentations/deck-agriculture/thumbs/deck-agriculture-04.jpg",
+     "figma": "https://www.figma.com/slides/HUIuPd1RrNzklpIu1BXpPA",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-agriculture-05",
+     "image": "presentations/deck-agriculture/deck-agriculture-05.png",
+     "thumb": "presentations/deck-agriculture/thumbs/deck-agriculture-05.jpg",
+     "figma": "https://www.figma.com/slides/HUIuPd1RrNzklpIu1BXpPA",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-agriculture-06",
+     "image": "presentations/deck-agriculture/deck-agriculture-06.png",
+     "thumb": "presentations/deck-agriculture/thumbs/deck-agriculture-06.jpg",
+     "figma": "https://www.figma.com/slides/HUIuPd1RrNzklpIu1BXpPA",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-agriculture-07",
+     "image": "presentations/deck-agriculture/deck-agriculture-07.png",
+     "thumb": "presentations/deck-agriculture/thumbs/deck-agriculture-07.jpg",
+     "figma": "https://www.figma.com/slides/HUIuPd1RrNzklpIu1BXpPA",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-agriculture-08",
+     "image": "presentations/deck-agriculture/deck-agriculture-08.png",
+     "thumb": "presentations/deck-agriculture/thumbs/deck-agriculture-08.jpg",
+     "figma": "https://www.figma.com/slides/HUIuPd1RrNzklpIu1BXpPA",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-agriculture-09",
+     "image": "presentations/deck-agriculture/deck-agriculture-09.png",
+     "thumb": "presentations/deck-agriculture/thumbs/deck-agriculture-09.jpg",
+     "figma": "https://www.figma.com/slides/HUIuPd1RrNzklpIu1BXpPA",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-agriculture-10",
+     "image": "presentations/deck-agriculture/deck-agriculture-10.png",
+     "thumb": "presentations/deck-agriculture/thumbs/deck-agriculture-10.jpg",
+     "figma": "https://www.figma.com/slides/HUIuPd1RrNzklpIu1BXpPA",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-agriculture-11",
+     "image": "presentations/deck-agriculture/deck-agriculture-11.png",
+     "thumb": "presentations/deck-agriculture/thumbs/deck-agriculture-11.jpg",
+     "figma": "https://www.figma.com/slides/HUIuPd1RrNzklpIu1BXpPA",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-agriculture-12",
+     "image": "presentations/deck-agriculture/deck-agriculture-12.png",
+     "thumb": "presentations/deck-agriculture/thumbs/deck-agriculture-12.jpg",
+     "figma": "https://www.figma.com/slides/HUIuPd1RrNzklpIu1BXpPA",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-agriculture-13",
+     "image": "presentations/deck-agriculture/deck-agriculture-13.png",
+     "thumb": "presentations/deck-agriculture/thumbs/deck-agriculture-13.jpg",
+     "figma": "https://www.figma.com/slides/HUIuPd1RrNzklpIu1BXpPA",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-agriculture-14",
+     "image": "presentations/deck-agriculture/deck-agriculture-14.png",
+     "thumb": "presentations/deck-agriculture/thumbs/deck-agriculture-14.jpg",
+     "figma": "https://www.figma.com/slides/HUIuPd1RrNzklpIu1BXpPA",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-agriculture-15",
+     "image": "presentations/deck-agriculture/deck-agriculture-15.png",
+     "thumb": "presentations/deck-agriculture/thumbs/deck-agriculture-15.jpg",
+     "figma": "https://www.figma.com/slides/HUIuPd1RrNzklpIu1BXpPA",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-agriculture-16",
+     "image": "presentations/deck-agriculture/deck-agriculture-16.png",
+     "thumb": "presentations/deck-agriculture/thumbs/deck-agriculture-16.jpg",
+     "figma": "https://www.figma.com/slides/HUIuPd1RrNzklpIu1BXpPA",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-agriculture-17",
+     "image": "presentations/deck-agriculture/deck-agriculture-17.png",
+     "thumb": "presentations/deck-agriculture/thumbs/deck-agriculture-17.jpg",
+     "figma": "https://www.figma.com/slides/HUIuPd1RrNzklpIu1BXpPA",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-agriculture-18",
+     "image": "presentations/deck-agriculture/deck-agriculture-18.png",
+     "thumb": "presentations/deck-agriculture/thumbs/deck-agriculture-18.jpg",
+     "figma": "https://www.figma.com/slides/HUIuPd1RrNzklpIu1BXpPA",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-agriculture-19",
+     "image": "presentations/deck-agriculture/deck-agriculture-19.png",
+     "thumb": "presentations/deck-agriculture/thumbs/deck-agriculture-19.jpg",
+     "figma": "https://www.figma.com/slides/HUIuPd1RrNzklpIu1BXpPA",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-agriculture-20",
+     "image": "presentations/deck-agriculture/deck-agriculture-20.png",
+     "thumb": "presentations/deck-agriculture/thumbs/deck-agriculture-20.jpg",
+     "figma": "https://www.figma.com/slides/HUIuPd1RrNzklpIu1BXpPA",
+     "ratio": 1.778
+    }
+   ]
+  },
+  "deck-corporate-overview": {
+   "title": "Corporate overview deck (Figma Slides)",
+   "kind": "presentations",
+   "format": "figma-slides",
+   "count": 20,
+   "figma": "https://www.figma.com/slides/4kRuyxI5okgyoXyapi1JhQ",
+   "source": "AdobeStock_2081034142.indt",
+   "adobe_stock_id": "2081034142",
+   "items": [
+    {
+     "name": "deck-corporate-overview-01",
+     "image": "presentations/deck-corporate-overview/deck-corporate-overview-01.png",
+     "thumb": "presentations/deck-corporate-overview/thumbs/deck-corporate-overview-01.jpg",
+     "figma": "https://www.figma.com/slides/4kRuyxI5okgyoXyapi1JhQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-corporate-overview-02",
+     "image": "presentations/deck-corporate-overview/deck-corporate-overview-02.png",
+     "thumb": "presentations/deck-corporate-overview/thumbs/deck-corporate-overview-02.jpg",
+     "figma": "https://www.figma.com/slides/4kRuyxI5okgyoXyapi1JhQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-corporate-overview-03",
+     "image": "presentations/deck-corporate-overview/deck-corporate-overview-03.png",
+     "thumb": "presentations/deck-corporate-overview/thumbs/deck-corporate-overview-03.jpg",
+     "figma": "https://www.figma.com/slides/4kRuyxI5okgyoXyapi1JhQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-corporate-overview-04",
+     "image": "presentations/deck-corporate-overview/deck-corporate-overview-04.png",
+     "thumb": "presentations/deck-corporate-overview/thumbs/deck-corporate-overview-04.jpg",
+     "figma": "https://www.figma.com/slides/4kRuyxI5okgyoXyapi1JhQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-corporate-overview-05",
+     "image": "presentations/deck-corporate-overview/deck-corporate-overview-05.png",
+     "thumb": "presentations/deck-corporate-overview/thumbs/deck-corporate-overview-05.jpg",
+     "figma": "https://www.figma.com/slides/4kRuyxI5okgyoXyapi1JhQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-corporate-overview-06",
+     "image": "presentations/deck-corporate-overview/deck-corporate-overview-06.png",
+     "thumb": "presentations/deck-corporate-overview/thumbs/deck-corporate-overview-06.jpg",
+     "figma": "https://www.figma.com/slides/4kRuyxI5okgyoXyapi1JhQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-corporate-overview-07",
+     "image": "presentations/deck-corporate-overview/deck-corporate-overview-07.png",
+     "thumb": "presentations/deck-corporate-overview/thumbs/deck-corporate-overview-07.jpg",
+     "figma": "https://www.figma.com/slides/4kRuyxI5okgyoXyapi1JhQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-corporate-overview-08",
+     "image": "presentations/deck-corporate-overview/deck-corporate-overview-08.png",
+     "thumb": "presentations/deck-corporate-overview/thumbs/deck-corporate-overview-08.jpg",
+     "figma": "https://www.figma.com/slides/4kRuyxI5okgyoXyapi1JhQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-corporate-overview-09",
+     "image": "presentations/deck-corporate-overview/deck-corporate-overview-09.png",
+     "thumb": "presentations/deck-corporate-overview/thumbs/deck-corporate-overview-09.jpg",
+     "figma": "https://www.figma.com/slides/4kRuyxI5okgyoXyapi1JhQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-corporate-overview-10",
+     "image": "presentations/deck-corporate-overview/deck-corporate-overview-10.png",
+     "thumb": "presentations/deck-corporate-overview/thumbs/deck-corporate-overview-10.jpg",
+     "figma": "https://www.figma.com/slides/4kRuyxI5okgyoXyapi1JhQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-corporate-overview-11",
+     "image": "presentations/deck-corporate-overview/deck-corporate-overview-11.png",
+     "thumb": "presentations/deck-corporate-overview/thumbs/deck-corporate-overview-11.jpg",
+     "figma": "https://www.figma.com/slides/4kRuyxI5okgyoXyapi1JhQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-corporate-overview-12",
+     "image": "presentations/deck-corporate-overview/deck-corporate-overview-12.png",
+     "thumb": "presentations/deck-corporate-overview/thumbs/deck-corporate-overview-12.jpg",
+     "figma": "https://www.figma.com/slides/4kRuyxI5okgyoXyapi1JhQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-corporate-overview-13",
+     "image": "presentations/deck-corporate-overview/deck-corporate-overview-13.png",
+     "thumb": "presentations/deck-corporate-overview/thumbs/deck-corporate-overview-13.jpg",
+     "figma": "https://www.figma.com/slides/4kRuyxI5okgyoXyapi1JhQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-corporate-overview-14",
+     "image": "presentations/deck-corporate-overview/deck-corporate-overview-14.png",
+     "thumb": "presentations/deck-corporate-overview/thumbs/deck-corporate-overview-14.jpg",
+     "figma": "https://www.figma.com/slides/4kRuyxI5okgyoXyapi1JhQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-corporate-overview-15",
+     "image": "presentations/deck-corporate-overview/deck-corporate-overview-15.png",
+     "thumb": "presentations/deck-corporate-overview/thumbs/deck-corporate-overview-15.jpg",
+     "figma": "https://www.figma.com/slides/4kRuyxI5okgyoXyapi1JhQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-corporate-overview-16",
+     "image": "presentations/deck-corporate-overview/deck-corporate-overview-16.png",
+     "thumb": "presentations/deck-corporate-overview/thumbs/deck-corporate-overview-16.jpg",
+     "figma": "https://www.figma.com/slides/4kRuyxI5okgyoXyapi1JhQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-corporate-overview-17",
+     "image": "presentations/deck-corporate-overview/deck-corporate-overview-17.png",
+     "thumb": "presentations/deck-corporate-overview/thumbs/deck-corporate-overview-17.jpg",
+     "figma": "https://www.figma.com/slides/4kRuyxI5okgyoXyapi1JhQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-corporate-overview-18",
+     "image": "presentations/deck-corporate-overview/deck-corporate-overview-18.png",
+     "thumb": "presentations/deck-corporate-overview/thumbs/deck-corporate-overview-18.jpg",
+     "figma": "https://www.figma.com/slides/4kRuyxI5okgyoXyapi1JhQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-corporate-overview-19",
+     "image": "presentations/deck-corporate-overview/deck-corporate-overview-19.png",
+     "thumb": "presentations/deck-corporate-overview/thumbs/deck-corporate-overview-19.jpg",
+     "figma": "https://www.figma.com/slides/4kRuyxI5okgyoXyapi1JhQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-corporate-overview-20",
+     "image": "presentations/deck-corporate-overview/deck-corporate-overview-20.png",
+     "thumb": "presentations/deck-corporate-overview/thumbs/deck-corporate-overview-20.jpg",
+     "figma": "https://www.figma.com/slides/4kRuyxI5okgyoXyapi1JhQ",
+     "ratio": 1.778
+    }
+   ]
+  },
+  "deck-business-presentation": {
+   "title": "Business presentation deck, dark (Figma Slides)",
+   "kind": "presentations",
+   "format": "figma-slides",
+   "count": 20,
+   "figma": "https://www.figma.com/slides/Qb351UudUotl3ru3igsHVQ",
+   "source": "AdobeStock_2074123569.indt",
+   "adobe_stock_id": "2074123569",
+   "items": [
+    {
+     "name": "deck-business-presentation-01",
+     "image": "presentations/deck-business-presentation/deck-business-presentation-01.png",
+     "thumb": "presentations/deck-business-presentation/thumbs/deck-business-presentation-01.jpg",
+     "figma": "https://www.figma.com/slides/Qb351UudUotl3ru3igsHVQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-business-presentation-02",
+     "image": "presentations/deck-business-presentation/deck-business-presentation-02.png",
+     "thumb": "presentations/deck-business-presentation/thumbs/deck-business-presentation-02.jpg",
+     "figma": "https://www.figma.com/slides/Qb351UudUotl3ru3igsHVQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-business-presentation-03",
+     "image": "presentations/deck-business-presentation/deck-business-presentation-03.png",
+     "thumb": "presentations/deck-business-presentation/thumbs/deck-business-presentation-03.jpg",
+     "figma": "https://www.figma.com/slides/Qb351UudUotl3ru3igsHVQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-business-presentation-04",
+     "image": "presentations/deck-business-presentation/deck-business-presentation-04.png",
+     "thumb": "presentations/deck-business-presentation/thumbs/deck-business-presentation-04.jpg",
+     "figma": "https://www.figma.com/slides/Qb351UudUotl3ru3igsHVQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-business-presentation-05",
+     "image": "presentations/deck-business-presentation/deck-business-presentation-05.png",
+     "thumb": "presentations/deck-business-presentation/thumbs/deck-business-presentation-05.jpg",
+     "figma": "https://www.figma.com/slides/Qb351UudUotl3ru3igsHVQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-business-presentation-06",
+     "image": "presentations/deck-business-presentation/deck-business-presentation-06.png",
+     "thumb": "presentations/deck-business-presentation/thumbs/deck-business-presentation-06.jpg",
+     "figma": "https://www.figma.com/slides/Qb351UudUotl3ru3igsHVQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-business-presentation-07",
+     "image": "presentations/deck-business-presentation/deck-business-presentation-07.png",
+     "thumb": "presentations/deck-business-presentation/thumbs/deck-business-presentation-07.jpg",
+     "figma": "https://www.figma.com/slides/Qb351UudUotl3ru3igsHVQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-business-presentation-08",
+     "image": "presentations/deck-business-presentation/deck-business-presentation-08.png",
+     "thumb": "presentations/deck-business-presentation/thumbs/deck-business-presentation-08.jpg",
+     "figma": "https://www.figma.com/slides/Qb351UudUotl3ru3igsHVQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-business-presentation-09",
+     "image": "presentations/deck-business-presentation/deck-business-presentation-09.png",
+     "thumb": "presentations/deck-business-presentation/thumbs/deck-business-presentation-09.jpg",
+     "figma": "https://www.figma.com/slides/Qb351UudUotl3ru3igsHVQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-business-presentation-10",
+     "image": "presentations/deck-business-presentation/deck-business-presentation-10.png",
+     "thumb": "presentations/deck-business-presentation/thumbs/deck-business-presentation-10.jpg",
+     "figma": "https://www.figma.com/slides/Qb351UudUotl3ru3igsHVQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-business-presentation-11",
+     "image": "presentations/deck-business-presentation/deck-business-presentation-11.png",
+     "thumb": "presentations/deck-business-presentation/thumbs/deck-business-presentation-11.jpg",
+     "figma": "https://www.figma.com/slides/Qb351UudUotl3ru3igsHVQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-business-presentation-12",
+     "image": "presentations/deck-business-presentation/deck-business-presentation-12.png",
+     "thumb": "presentations/deck-business-presentation/thumbs/deck-business-presentation-12.jpg",
+     "figma": "https://www.figma.com/slides/Qb351UudUotl3ru3igsHVQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-business-presentation-13",
+     "image": "presentations/deck-business-presentation/deck-business-presentation-13.png",
+     "thumb": "presentations/deck-business-presentation/thumbs/deck-business-presentation-13.jpg",
+     "figma": "https://www.figma.com/slides/Qb351UudUotl3ru3igsHVQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-business-presentation-14",
+     "image": "presentations/deck-business-presentation/deck-business-presentation-14.png",
+     "thumb": "presentations/deck-business-presentation/thumbs/deck-business-presentation-14.jpg",
+     "figma": "https://www.figma.com/slides/Qb351UudUotl3ru3igsHVQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-business-presentation-15",
+     "image": "presentations/deck-business-presentation/deck-business-presentation-15.png",
+     "thumb": "presentations/deck-business-presentation/thumbs/deck-business-presentation-15.jpg",
+     "figma": "https://www.figma.com/slides/Qb351UudUotl3ru3igsHVQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-business-presentation-16",
+     "image": "presentations/deck-business-presentation/deck-business-presentation-16.png",
+     "thumb": "presentations/deck-business-presentation/thumbs/deck-business-presentation-16.jpg",
+     "figma": "https://www.figma.com/slides/Qb351UudUotl3ru3igsHVQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-business-presentation-17",
+     "image": "presentations/deck-business-presentation/deck-business-presentation-17.png",
+     "thumb": "presentations/deck-business-presentation/thumbs/deck-business-presentation-17.jpg",
+     "figma": "https://www.figma.com/slides/Qb351UudUotl3ru3igsHVQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-business-presentation-18",
+     "image": "presentations/deck-business-presentation/deck-business-presentation-18.png",
+     "thumb": "presentations/deck-business-presentation/thumbs/deck-business-presentation-18.jpg",
+     "figma": "https://www.figma.com/slides/Qb351UudUotl3ru3igsHVQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-business-presentation-19",
+     "image": "presentations/deck-business-presentation/deck-business-presentation-19.png",
+     "thumb": "presentations/deck-business-presentation/thumbs/deck-business-presentation-19.jpg",
+     "figma": "https://www.figma.com/slides/Qb351UudUotl3ru3igsHVQ",
+     "ratio": 1.778
+    },
+    {
+     "name": "deck-business-presentation-20",
+     "image": "presentations/deck-business-presentation/deck-business-presentation-20.png",
+     "thumb": "presentations/deck-business-presentation/thumbs/deck-business-presentation-20.jpg",
+     "figma": "https://www.figma.com/slides/Qb351UudUotl3ru3igsHVQ",
+     "ratio": 1.778
+    }
+   ]
   }
  }
 }

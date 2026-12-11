@@ -151,7 +151,8 @@ All uploaded to this project (originals in `uploads/`):
 - `assets/icons/brand/`: 32 RHM brand icons, 4 styles x 4 colors, 128px PNG (see ICONOGRAPHY)
 - `guidelines/`: specimen cards (colors, type, spacing, brand, content) + `audiences.md` persona messaging guide
 - `templates/client-one-pager/`: letter-size client one-pager for AEs, persona switch in Tweaks
-- `templates/graphics/`: 170 RHM-branded stock templates (4 presentation decks, 5 infographic sets, 9 poster sets) as PNG/JPG images + vector PDFs. Open `templates/graphics/index.html` to browse; see its `README.md` for rules (replace lorem ipsum, keep logo as placed, RHM internal use only)
+- `templates/graphics/`: 250 RHM-branded stock templates (8 presentation decks, 5 infographic sets, 9 poster sets) as PNG/JPG images + vector PDFs. Open `templates/graphics/index.html` to browse; see its `README.md` for rules (replace lorem ipsum, keep logo as placed, RHM internal use only)
+- **Figma Slides deck templates** (editable, preferred for presentations): Comparison, Agriculture (Template-000), Corporate overview and Business presentation decks in the Figma folder "Presentation templates" (https://www.figma.com/files/team/1580635102958854273/folder/710258013). Previews and the how-to (photo slots, chart data variables, rings, timeline) are in `templates/graphics/README.md` under "Figma Slides decks"
 - `components/`: React primitives (below)
 - `ui_kits/website/`: marketing site click-through
 - `SKILL.md`: agent skill entry
