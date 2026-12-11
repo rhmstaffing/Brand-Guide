@@ -145,14 +145,14 @@ All uploaded to this project (originals in `uploads/`):
 - `fonts/`: RHM_Title, RHM Subtitle (regular + italic), Josefin Sans, Google Sans (TTF)
 - `assets/motion/line-wave.js`: `<rhm-line-wave>` animated line ribbon (signature loop)
 - `tokens/effects.css`: parallelogram clips, edge-fade masks, loop keyframes + utility classes
-- `assets/logo/`: `rhm-horizontal-blue.png`, `rhm-horizontal-white.png`
+- `logo/`: full logo in Solid Blue (navy), Solid Blue on white, Dark Navy, Black and White, plus the Illustrator source `RHM_Staffing_Solutions_Horizontal_Logo.ai`. `logo/icon/`: the RHM icon (mark only) in Solid Blue, Dark Navy and White. See `logo/README.md` for which to use where
 - `assets/backgrounds/`: grain (navy-sky, cyan-streak, cobalt-glow, cream-wave, midnight-arc, midnight-streak, blue-streak, midnight-beam), glass (glass-texture, fluted-glass, stacked-plates, ring, circles-dark, circles-light, panels-light, panes-dark, grid-light, diagonal-bars), fluid (blue-wave, blue-violet, liquid-glass, blue-swirl, sky-wave), fluted (blue-glow, wave-line), soft blobs (blue, cyan). Files are in `backgrounds/`
 - `assets/lines/`: wave-blue-01..03, wave-cyan-01, wave-black-01, wave-white-01..06, wave-white-wide-01..02
 - `assets/reference/`: original palette sheet
 - `assets/icons/brand/`: 32 RHM brand icons, 4 styles x 4 colors, 128px PNG (see ICONOGRAPHY)
 - `guidelines/`: specimen cards (colors, type, spacing, brand, content) + `audiences.md` persona messaging guide
 - `templates/client-one-pager/`: letter-size client one-pager for AEs, persona switch in Tweaks
-- `templates/graphics/`: 170 RHM-branded stock templates (4 presentation decks, 5 infographic sets, 9 poster sets) as PNG/JPG images + vector PDFs. Open `templates/graphics/index.html` to browse; see its `README.md` for rules (replace lorem ipsum, keep logo as placed, RHM internal use only)
+- `templates/graphics/`: 170 RHM-branded stock templates (4 presentation decks, 5 infographic sets, 9 poster sets) as PNG/JPG images + vector PDFs, plus 5 editable PowerPoint decks in `presentations/powerpoint/` and a link to the Figma Slides decks. Posters and covers have no text or logo. Open `templates/graphics/index.html` to browse; see its `README.md` for rules (replace lorem ipsum, keep logo as placed on slides, RHM internal use only)
 - `components/`: React primitives (below)
 - `ui_kits/website/`: marketing site click-through
 - `SKILL.md`: agent skill entry

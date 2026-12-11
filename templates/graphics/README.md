@@ -11,11 +11,27 @@
 ## Rules
 
 - Replace all lorem ipsum with real copy before sharing. Follow the content rules in this repo (no em dashes, digits for numbers, sentence case headings).
-- Keep the RHM logo exactly as placed. Never recolor or stretch it.
-- Poster text such as "Abstract design", "Inspiration" or "Cover design" is outlined artwork from the stock file, not live text. Cover it or delete it in Illustrator before use.
+- Keep the RHM logo exactly as placed on slides and infographics. Never recolor or stretch it.
+- Posters and covers have no text and no logo. They are clean backgrounds: add your own headline, copy and the RHM logo (from `logo/`) on top.
 - Licensed through RHM's Adobe Stock account. For RHM use only. Do not resell or share the files outside RHM.
 
 ## Presentations
+
+### Editable decks (use these first)
+
+**Figma Slides:** all editable Figma decks live in the [Presentation templates folder](https://www.figma.com/files/team/1580635102958854273/folder/710258013).
+
+**PowerPoint:** download from `presentations/powerpoint/`. Titles use Bahnschrift Condensed, headings Century Gothic, body Segoe UI, so they open correctly on any Windows PC.
+
+| Deck | Slides | File |
+|---|---|---|
+| RHM presentation template | 30 | [`RHM_Presentation_Template.pptx`](presentations/powerpoint/RHM_Presentation_Template.pptx) |
+| RHM infographics library | 79 | [`RHM_Infographics_Library.pptx`](presentations/powerpoint/RHM_Infographics_Library.pptx) |
+| Template 002 | 11 | [`Template_002.pptx`](presentations/powerpoint/Template_002.pptx) |
+| Template 005 | 8 | [`Template_005.pptx`](presentations/powerpoint/Template_005.pptx) |
+| Template 006 | 22 | [`Template_006.pptx`](presentations/powerpoint/Template_006.pptx) |
+
+### Image decks
 
 | Set | Templates | Folder | Adobe Stock ID |
 |---|---|---|---|

@@ -1352,5 +1352,43 @@
     }
    ]
   }
- }
+ },
+ "figma_presentations_folder": "https://www.figma.com/files/team/1580635102958854273/folder/710258013",
+ "powerpoint": [
+  {
+   "name": "RHM_Presentation_Template",
+   "title": "RHM presentation template",
+   "slides": 30,
+   "file": "presentations/powerpoint/RHM_Presentation_Template.pptx",
+   "cover": "presentations/powerpoint/covers/RHM_Presentation_Template.jpg"
+  },
+  {
+   "name": "RHM_Infographics_Library",
+   "title": "RHM infographics library",
+   "slides": 79,
+   "file": "presentations/powerpoint/RHM_Infographics_Library.pptx",
+   "cover": "presentations/powerpoint/covers/RHM_Infographics_Library.jpg"
+  },
+  {
+   "name": "Template_002",
+   "title": "Template 002",
+   "slides": 11,
+   "file": "presentations/powerpoint/Template_002.pptx",
+   "cover": "presentations/powerpoint/covers/Template_002.jpg"
+  },
+  {
+   "name": "Template_005",
+   "title": "Template 005",
+   "slides": 8,
+   "file": "presentations/powerpoint/Template_005.pptx",
+   "cover": "presentations/powerpoint/covers/Template_005.jpg"
+  },
+  {
+   "name": "Template_006",
+   "title": "Template 006",
+   "slides": 22,
+   "file": "presentations/powerpoint/Template_006.pptx",
+   "cover": "presentations/powerpoint/covers/Template_006.jpg"
+  }
+ ]
 }
