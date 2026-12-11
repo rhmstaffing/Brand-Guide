@@ -1,6 +1,6 @@
 # RHM templates
 
-170 ready-to-use templates rebranded from licensed Adobe Stock files with RHM colors, fonts and logo. Text is lorem ipsum placeholder copy. Open `index.html` in a browser to browse them all.
+250 ready-to-use templates rebranded from licensed Adobe Stock files with RHM colors, fonts and logo. Text is lorem ipsum placeholder copy. Open `index.html` in a browser to browse them all.
 
 ## What each template has
 
@@ -23,6 +23,38 @@
 | Business analysis deck | 20 | `presentations/deck-business-analysis/` | 2060732323 |
 | Business pitch deck | 20 | `presentations/deck-business-pitch/` | 2060738004 |
 | Company profile deck (light) | 22 | `presentations/deck-company-profile-light/` | 1697637191 |
+
+## Figma Slides decks (editable)
+
+Four 20-slide decks built as Figma Slides files in the Figma folder **Presentation templates**. These are the fully editable versions: live text, RHM fonts and colors, the RHM logo, drag-and-drop photo slots and charts you can edit. The PNGs in each folder are previews (1448 px wide).
+
+| Deck | Slides | Text | Folder | Figma Slides file | Adobe Stock ID |
+|---|---|---|---|---|---|
+| Comparison deck | 20 | lorem ipsum | `presentations/deck-comparison/` | [Open](https://www.figma.com/slides/kUNuzkVHZOaxOvhwLmPGTg) | 2205877837 |
+| Agriculture deck (Template-000) | 20 | lorem ipsum | `presentations/deck-agriculture/` | [Open](https://www.figma.com/slides/HUIuPd1RrNzklpIu1BXpPA) | 2164548990 |
+| Corporate overview deck | 20 | sample copy | `presentations/deck-corporate-overview/` | [Open](https://www.figma.com/slides/4kRuyxI5okgyoXyapi1JhQ) | 2081034142 |
+| Business presentation deck (dark) | 20 | sample copy | `presentations/deck-business-presentation/` | [Open](https://www.figma.com/slides/Qb351UudUotl3ru3igsHVQ) | 2074123569 |
+
+Folder: https://www.figma.com/files/team/1580635102958854273/folder/710258013
+
+### How to use the Figma Slides decks
+
+- **Make a copy first.** Duplicate the file in Figma, then edit the copy. Keep the originals as clean templates.
+- **Text:** click and type. Fonts are set: RHM Title for big titles, Josefin Sans for headings and labels, Google Sans for body text.
+- **Photos:** every gray box that says "Drag & drop a photo here" is a photo slot. Drag a photo from your computer onto it, or select it and swap the image in the Fill panel. It crops to the slot shape.
+- **Logo:** the RHM logo is already placed (white on dark slides, blue on light). Never recolor, stretch or replace it.
+- **Website:** rhmstaffing.net is already filled in where the template had a website.
+
+### Editing charts
+
+| Chart | Where | How to change it |
+|---|---|---|
+| Bar charts and progress bars | Comparison 3, 7, 11, 13, 17, 20. Agriculture 3, 9, 14 | Click an empty spot on the canvas, open the Variables panel, go to **Chart data** > **Slide NN** > **Bar NN** and type the number. The bar and its label update together. |
+| Project timeline | Business presentation 14 | In **Chart data** > **Slide 14**, each task has a **start week** and a **length (weeks)**. The bar moves and resizes. Edit the "W01–02" label by hand. |
+| Progress rings and donut | Comparison 12, 20. Agriculture 5 | Select the arc and set its **Sweep** % in the design panel (or drag the arc handle). Then type the new number in the center. |
+| Line and area charts | Corporate overview 6. Agriculture 3, 12. Comparison 14 | Double-click the line or shaded area and drag its points. Move the dots to match. |
+
+Do not delete the **Chart parts (don't delete)** section on the canvas above the slides. It holds the pieces that make the bars follow the numbers.
 
 ## Infographics
 
