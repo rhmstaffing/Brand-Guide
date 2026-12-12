@@ -830,5 +830,13 @@
     "presentations/figma/business-presentation-04.jpg"
    ]
   }
+ ],
+ "figma_flyers": [
+  {
+   "title": "Recruiter hiring flyer",
+   "url": "https://www.figma.com/design/pDALYbftNHxjrtXLqp12sP/RHM-Recruiter-Hiring-Flyer-Template",
+   "size": "letter",
+   "preview": "flyers/recruiter-hiring-flyer.jpg"
+  }
  ]
 }

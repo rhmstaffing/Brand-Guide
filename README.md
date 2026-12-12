@@ -17,7 +17,7 @@ Everything you need to make on-brand RHM work: logo, colors, fonts, icons, backg
 | `fonts/` | RHM Title, RHM Subtitle, Josefin Sans, Google Sans |
 | `tokens/` + `styles.css` | Colors, type, spacing and effects as CSS |
 | `guidelines/` | Visual rule pages: brand, colors, type, spacing, content and audiences |
-| `templates/` | Figma Slides and PowerPoint decks, infographics, posters and the client one-pager. Open `templates/index.html` to browse |
+| `templates/` | Figma Slides and PowerPoint decks, the Figma recruiter hiring flyer, infographics, posters, social GIFs and the client one-pager. Open `templates/index.html` to browse |
 | `components/` | React UI components for websites |
 | `ui_kits/website/` | Website click-through built from the components |
 | `tools/` | Scripts that make icons, QR codes and the animated GIFs |

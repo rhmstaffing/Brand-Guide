@@ -1,6 +1,6 @@
 # RHM templates
 
-88 ready-to-use image templates, plus editable Figma Slides and PowerPoint decks, rebranded from licensed Adobe Stock files with RHM colors, fonts and logo. Text is lorem ipsum placeholder copy. Open `index.html` in a browser to browse them all.
+88 ready-to-use image templates, plus editable Figma Slides decks, a Figma flyer and PowerPoint decks, rebranded from licensed Adobe Stock files with RHM colors, fonts and logo. Text is lorem ipsum placeholder copy. Open `index.html` in a browser to browse them all.
 
 ## What each template has
 
@@ -55,6 +55,16 @@ Download from `presentations/powerpoint/`. Titles use Bahnschrift Condensed, hea
 | Template 006 | 22 | [`Template_006.pptx`](presentations/powerpoint/Template_006.pptx) |
 
 
+## Flyers
+
+Editable flyer templates in Figma. Details and how-to in `flyers/README.md`.
+
+| Flyer | Size | Figma file | Preview |
+|---|---|---|---|
+| Recruiter hiring flyer | Letter | [Open](https://www.figma.com/design/pDALYbftNHxjrtXLqp12sP/RHM-Recruiter-Hiring-Flyer-Template) | `flyers/recruiter-hiring-flyer.jpg` |
+
+Make a copy first, fill in the text in the right panel, and never enter client locations.
+
 ## Infographics
 
 | Set | Templates | Folder | Adobe Stock ID |
@@ -64,6 +74,8 @@ Download from `presentations/powerpoint/`. Titles use Bahnschrift Condensed, hea
 | Infographic elements kit | 4 | `infographics/infographic-elements-kit/` | 300708488 |
 | Project progress infographic | 1 | `infographics/infographic-project-progress/` | 2097783416 |
 | Success roadmap infographics | 22 | `infographics/infographic-success-roadmap/` | 1995861958 |
+
+Animated infographics are in `infographics/GIFs/`. Animated social and email graphics (Now Hiring posts, email banner, tagline) are in `social/GIFs/`.
 
 ## Posters and covers
 
