@@ -26,7 +26,7 @@ Four 20-slide decks in the Figma folder [Presentation templates](https://www.fig
 | Deck | Slides | Figma Slides file | Examples | Adobe Stock ID |
 |---|---|---|---|---|
 | Comparison deck | 20 | [Open](https://www.figma.com/slides/kUNuzkVHZOaxOvhwLmPGTg) | `presentations/figma/comparison-01.jpg` to `-04` | 2205877837 |
-| Agriculture deck (Template-000) | 20 | [Open](https://www.figma.com/slides/HUIuPd1RrNzklpIu1BXpPA) | `presentations/figma/agriculture-01.jpg` to `-04` | 2164548990 |
+| Template 000 | 20 | [Open](https://www.figma.com/slides/HUIuPd1RrNzklpIu1BXpPA) | `presentations/figma/template-000-01.jpg` to `-04` | 2164548990 |
 | Corporate overview deck | 20 | [Open](https://www.figma.com/slides/4kRuyxI5okgyoXyapi1JhQ) | `presentations/figma/corporate-overview-01.jpg` to `-04` | 2081034142 |
 | Business presentation deck (dark) | 20 | [Open](https://www.figma.com/slides/Qb351UudUotl3ru3igsHVQ) | `presentations/figma/business-presentation-01.jpg` to `-04` | 2074123569 |
 
