@@ -21,14 +21,20 @@ Use the Figma Slides decks first. Use the PowerPoint decks when you need a file 
 
 ### Figma Slides decks (editable)
 
-Four 20-slide decks in the Figma folder [Presentation templates](https://www.figma.com/files/team/1580635102958854273/folder/710258013). Live text, RHM fonts and colors, the RHM logo, drag-and-drop photo slots and editable charts. Example slides from each deck are in `presentations/figma/`.
+Ten decks in the Figma folder [Presentation templates](https://www.figma.com/files/team/1580635102958854273/folder/710258013). Live text, RHM fonts and colors, the RHM logo, drag-and-drop photo slots and editable charts. Example slides from each deck are in `presentations/figma/`.
 
-| Deck | Slides | Figma Slides file | Examples | Adobe Stock ID |
-|---|---|---|---|---|
-| Comparison deck | 20 | [Open](https://www.figma.com/slides/kUNuzkVHZOaxOvhwLmPGTg) | `presentations/figma/comparison-01.jpg` to `-04` | 2205877837 |
-| Template 000 | 20 | [Open](https://www.figma.com/slides/HUIuPd1RrNzklpIu1BXpPA) | `presentations/figma/template-000-01.jpg` to `-04` | 2164548990 |
-| Corporate overview deck | 20 | [Open](https://www.figma.com/slides/4kRuyxI5okgyoXyapi1JhQ) | `presentations/figma/corporate-overview-01.jpg` to `-04` | 2081034142 |
-| Business presentation deck (dark) | 20 | [Open](https://www.figma.com/slides/Qb351UudUotl3ru3igsHVQ) | `presentations/figma/business-presentation-01.jpg` to `-04` | 2074123569 |
+| Deck | Slides | Figma Slides file | Examples |
+|---|---|---|---|
+| RHM presentation template | 30 | [Open](https://www.figma.com/slides/KoHqyb5SwpaPT9Vob34MgZ) | `presentations/figma/presentation-template-01.jpg` to `-04` |
+| RHM infographics library | 79 | [Open](https://www.figma.com/slides/adwblDxsoZUh167K9k0Gca) | `presentations/figma/infographics-library-01.jpg` to `-04` |
+| RHM live infographics | 12 | [Open](https://www.figma.com/slides/wYIw4XVpiKIpCsfrjF2tXJ) | `presentations/figma/live-infographics-01.jpg` to `-04` |
+| Business pitch deck | 20 | [Open](https://www.figma.com/slides/JSkjMNSDCD4OQviDNPzI4y) | `presentations/figma/business-pitch-01.jpg` to `-04` |
+| AI and tech deck | 20 | [Open](https://www.figma.com/slides/6ETTzfww7upcxV8Rrm9Kvo) | `presentations/figma/ai-tech-01.jpg` to `-04` |
+| Business analysis deck | 20 | [Open](https://www.figma.com/slides/koe5h2GCSAIkUCUiHv0VpC) | `presentations/figma/business-analysis-01.jpg` to `-04` |
+| Comparison deck | 20 | [Open](https://www.figma.com/slides/kUNuzkVHZOaxOvhwLmPGTg) | `presentations/figma/comparison-01.jpg` to `-04` |
+| Template 000 | 20 | [Open](https://www.figma.com/slides/HUIuPd1RrNzklpIu1BXpPA) | `presentations/figma/template-000-01.jpg` to `-04` |
+| Corporate overview deck | 20 | [Open](https://www.figma.com/slides/4kRuyxI5okgyoXyapi1JhQ) | `presentations/figma/corporate-overview-01.jpg` to `-04` |
+| Business presentation deck (dark) | 20 | [Open](https://www.figma.com/slides/Qb351UudUotl3ru3igsHVQ) | `presentations/figma/business-presentation-01.jpg` to `-04` |
 
 ![Corporate overview deck](presentations/figma/corporate-overview-01.jpg)
 ![Business presentation deck](presentations/figma/business-presentation-01.jpg)
@@ -67,13 +73,15 @@ Make a copy first, fill in the text in the right panel, and never enter client l
 
 ## Infographics
 
-| Set | Templates | Folder | Adobe Stock ID |
-|---|---|---|---|
-| Block tower growth infographic | 1 | `infographics/infographic-block-tower/` | 2006874238 |
-| Challenges and strategy infographics | 20 | `infographics/infographic-challenges-strategy/` | 1896116591 |
-| Infographic elements kit | 4 | `infographics/infographic-elements-kit/` | 300708488 |
-| Project progress infographic | 1 | `infographics/infographic-project-progress/` | 2097783416 |
-| Success roadmap infographics | 22 | `infographics/infographic-success-roadmap/` | 1995861958 |
+Every set is also an editable Figma file (last column). Make a copy before you edit.
+
+| Set | Templates | Folder | Adobe Stock ID | Figma file |
+|---|---|---|---|---|
+| Block tower growth infographic | 1 | `infographics/infographic-block-tower/` | 2006874238 | [Open](https://www.figma.com/design/GiZxjwIoAgf27R00VCRIit) |
+| Challenges and strategy infographics | 20 | `infographics/infographic-challenges-strategy/` | 1896116591 | [Open](https://www.figma.com/design/KLQBC6UYEofCukrAiRoqDV) |
+| Infographic elements kit | 4 | `infographics/infographic-elements-kit/` | 300708488 | [Open](https://www.figma.com/design/3h4VVzB6u7VuxrxhXMnBrF) |
+| Project progress infographic | 1 | `infographics/infographic-project-progress/` | 2097783416 | [Open](https://www.figma.com/design/hiFAozMbfepOUjx7jRTaL0) |
+| Success roadmap infographics | 22 | `infographics/infographic-success-roadmap/` | 1995861958 | [Open](https://www.figma.com/design/iOCmAR29XMJ6a8KOEsK22O) |
 
 Animated infographics are in `infographics/GIFs/`. Animated social and email graphics (Now Hiring posts, email banner, tagline) are in `social/GIFs/`.
 
