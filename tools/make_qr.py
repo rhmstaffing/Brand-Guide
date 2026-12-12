@@ -3,8 +3,9 @@ def matrix(data):
     q=qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_Q,border=0); q.add_data(data); q.make(fit=True)
     return q.get_matrix()
 def draw(data,color,out,px=1200,border=4,cut=0.38,bg=None):
-    # Sky always goes on a dark background (Navy by default). Every other color goes on white.
-    if bg is None: bg='#02195C' if color.upper()=='#52C0E4' else '#FFFFFF'
+    # Allowed: Navy, Blue or Ink on white, or White on Navy or Ink. Never Sky: it is too light for cameras.
+    if color.upper()=='#52C0E4': raise ValueError('Never use Sky for QR codes. Use White on Navy or Ink instead.')
+    if bg is None: bg='#02195C' if color.upper()=='#FFFFFF' else '#FFFFFF'
     M=matrix(data); n=len(M); N=n+2*border; s=px/N
     surf=cairo.ImageSurface(cairo.FORMAT_ARGB32,px,px); c=cairo.Context(surf)
     c.set_source_rgb(*[int(bg[i:i+2],16)/255 for i in (1,3,5)]); c.paint()

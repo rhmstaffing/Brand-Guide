@@ -164,7 +164,7 @@ All uploaded to this project (now sorted into `assets/`, `fonts/` and `tokens/`)
 
 ### QR codes
 
-One solid brand color. Blue, Navy and Ink go on plain white. **Sky always goes on a dark background (Navy or Ink), never on white or gray.** Keep a 4-block margin; square eyes; square blocks with some ends cut on a slant like the logo; no dots, gradients, black or center logos; always test-scan. Rules and examples in `assets/qr/`, generator in `tools/make_qr.py`.
+Heavy contrast only, or a camera won't read it: Navy, Blue or Ink on plain white, or White on Navy or Ink. **Never use Sky (or any light color) for a QR code.** One solid color, a 4-block margin; square eyes; square blocks with some ends cut on a slant like the logo; no dots, gradients, black or center logos; always test-scan. Rules and examples in `assets/qr/`, generator in `tools/make_qr.py`.
 
 ---
 
@@ -181,7 +181,7 @@ One solid brand color. Blue, Navy and Ink go on plain white. **Sky always goes o
 - `assets/reference/`: original palette sheet, repo thumbnail
 - `assets/photos/`: licensed Adobe Stock photos
 - `assets/icons/`: 77 RHM brand icons, 4 styles x 4 colors x 3 sizes (see ICONOGRAPHY)
-- `assets/qr/`: QR code rules and examples (Sky only on Navy or Ink)
+- `assets/qr/`: QR code rules and examples (dark on white, or white on Navy or Ink; never Sky)
 - `tools/`: `make_icons.py`, `icon_list.py`, `make_qr.py`
 - `guidelines/`: specimen cards (colors, type, spacing, brand, content, icons) + `content/audiences.md` persona messaging guide
 - `templates/client-one-pager/`: letter-size client one-pager for AEs, persona switch in Tweaks
