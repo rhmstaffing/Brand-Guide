@@ -9,5 +9,6 @@ The design system artifact "RHM Staffing Solutions" in Claude mirrors this repo.
 | Templates group | `templates/` |
 | Reference group (QR examples) | `assets/qr/` |
 | `fonts/` | `fonts/` |
+| Motion GIFs group (lighter GIFs only, the design system has a size cap) | `assets/motion/gifs/` (all of them) |
 
 When something changes in one place, update the other.
