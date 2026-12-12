@@ -136,8 +136,18 @@ def paste_rgba(arr_bgr, img_rgba, x, y, alpha=1.0):
     return out.astype(np.uint8)
 
 # ---------- encoder ----------
+def gif_dest(name):
+    """Each GIF goes in the GIFs folder next to static files of the same kind."""
+    if name.startswith('background_'): return 'assets/backgrounds/GIFs/'
+    if name.startswith('icon_'): return 'assets/icons/GIFs/'
+    if name.startswith('element_'): return 'assets/motion/GIFs/'
+    if name.startswith('infographic_'): return 'templates/infographics/GIFs/'
+    if name in ('graphic_logo_reveal.gif', 'graphic_icon_pulse.gif'): return 'assets/logo/GIFs/'
+    return 'templates/social/GIFs/'
+
 def encode(frames, w, h, fps, path, dither='bayer:bayer_scale=5', colors=256, lossy=40):
     """frames: iterable of uint8 BGR arrays."""
+    name = os.path.basename(path); path = ROOT + gif_dest(name) + name; os.makedirs(os.path.dirname(path), exist_ok=True)
     pal = f"[0:v]split[a][b];[a]palettegen=max_colors={colors}:stats_mode=full[p];[b][p]paletteuse=dither={dither}" + (":diff_mode=rectangle")
     cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{w}x{h}', '-r', str(fps),
            '-i', '-', '-filter_complex', pal, '-loop', '0', path]

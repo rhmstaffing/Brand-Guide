@@ -3,7 +3,7 @@ from svgpathtools import parse_path
 from lib import ROOT, C, encode, ease, ease_out, ease_back
 
 ICDIR = 'node_modules/lucide-static/icons/'
-OUT = ROOT + 'assets/motion/gifs/'
+OUT = ROOT  # lib.encode saves each GIF in its GIFs folder
 S, FPS, SEC = 240, 20, 3
 N = FPS * SEC
 SC = 3.4  # icon scale (24 -> ~82px)

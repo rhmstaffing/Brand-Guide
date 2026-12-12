@@ -1,7 +1,7 @@
 import sys, math, numpy as np, cv2, cairocffi as cairo
 from lib import *
 
-OUT = ROOT + 'assets/motion/gifs/'
+OUT = ROOT  # lib.encode saves each GIF in its GIFs folder
 W, H = 1280, 720
 TAU = 2 * math.pi
 Q = 4

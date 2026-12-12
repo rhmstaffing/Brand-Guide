@@ -2,7 +2,7 @@ import sys, math, numpy as np, cv2, cairocffi as cairo
 from PIL import Image
 from lib import *
 
-OUT = ROOT + 'assets/motion/gifs/'
+OUT = ROOT  # lib.encode saves each GIF in its GIFs folder
 TAU = 2 * math.pi
 
 # ---------- glass helper ----------

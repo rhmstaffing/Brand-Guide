@@ -1,6 +1,6 @@
 # GIF maker
 
-Python scripts that render the animated GIFs in `assets/motion/gifs/`. Run them from the repo root.
+Python scripts that render the animated GIFs. Each one is saved in the `GIFs` folder next to static files of the same kind (see `assets/motion/GIFs/README.md`). Run them from the repo root.
 
 | Script | Makes |
 |---|---|

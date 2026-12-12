@@ -3,7 +3,7 @@ from lib import *
 from elements import glass, rr_path, cyc
 from graphics import logo, icon_img, fade_all, MUTED
 
-OUT = ROOT + 'assets/motion/gifs/'
+OUT = ROOT  # lib.encode saves each GIF in its GIFs folder
 TAU = 2 * math.pi
 TAG = 'THE RIGHT TALENT. RIGHT NOW.'
 

@@ -3,7 +3,7 @@ from PIL import Image
 from lib import *
 from elements import glass, rr_path, cyc
 
-OUT = ROOT + 'assets/motion/gifs/'
+OUT = ROOT  # lib.encode saves each GIF in its GIFs folder
 TAU = 2 * math.pi
 LOGO = ROOT + 'assets/logo/'
 ICDIR = 'node_modules/lucide-static/icons/'

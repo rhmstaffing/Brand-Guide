@@ -1,7 +1,7 @@
 import sys, math, numpy as np, cv2, cairocffi as cairo
 from lib import *
 
-OUT = ROOT + 'assets/motion/gifs/'
+OUT = ROOT  # lib.encode saves each GIF in its GIFs folder
 W, H, FPS = 1280, 720, 10   # presentation size, 16:9
 K = W / 800                 # scale from the old 800px layouts
 TAU = 2 * math.pi
