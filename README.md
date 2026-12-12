@@ -123,18 +123,21 @@ All uploaded to this project (originals in `uploads/`):
 
 ## ICONOGRAPHY
 
-- **Brand icon set (use first).** 32 custom RHM icons from the Brand Guide repo (`rhmstaffing/Brand-Guide`, `components/Icons/`), copied as 128px PNGs to `assets/icons/brand/<style>/<color>/<name>.png`.
+- **Brand icon set (use first).** 77 RHM icons in `components/Icons/` (see its README for the full list, rules and how to add more), also copied as 128px PNGs to `assets/icons/brand/<style>/<color>/<name>.png` in the design system.
   - Styles: `line` (outline only), `solid-circle`, `solid-square`, `tinted-square` (icon on a light tint of its color).
   - Colors: `blue`, `navy`, `sky`, `white`. Use `white` only on dark or photo backgrounds.
-  - Names by group: **benefits** (dental, dependents, discounts, eap, medical, vision, weekly-pay), **careers** (401k, commission, fast-track, incentive-trips, training), **client** (benchmarks, compliance, conversion, retention, scale, time-to-fill), **contact** (email, location, phone), **industry** (architecture-construction, embedded-engineering, engineering, life-sciences, light-industrial, manufacturing, skilled-trades), **screening** (interview, orientation, phone-screen, references).
-  - Example: `assets/icons/brand/tinted-square/blue/industry-manufacturing.png`.
+  - Groups: **benefits**, **careers**, **client**, **contact** (now with website, calendar, mobile, text, QR code, LinkedIn, Facebook, Instagram), **culture** (teamwork, leadership, growth, development, mentorship, recognition, goals, ideas, community, celebration), **industry** (now 22, adding warehouse, transportation, forklift, electrical, welding, machining, maintenance, quality control, pharmaceuticals, healthcare, office and administrative, IT, automotive, energy, food production), **screening** (now with background check and drug test).
   - Pick one style per piece and don't mix styles in one row. Tinted square fits light layouts, solid fits heroes and dark bands, line fits dense lists.
-  - Gap: `line/sky` is missing benefits-dental, dependents, discounts and eap in the repo. 512px and 1024px sizes exist in the repo if you need print resolution.
+  - 512px and 1024px sizes exist for print.
 - **UI glyphs (fallback).** For small UI icons the brand set doesn't cover (arrows, menu, close, check), the system uses **Lucide** (outline, 2px stroke, round caps) from CDN (`lucide-static@0.460.0`) via the `Icon` component, which masks the SVG so it takes `currentColor`. Never use Lucide where a brand icon exists.
 - Sizes: 16 to 20px inline, 22px inside card icon squares, 24 to 28px in feature rows.
 - Color: RHM Blue on light, Sky on dark.
 - **No emoji. No unicode symbols as icons.** The only brand graphics are the logo PNGs and line-wave PNGs.
 - Lucide names for UI glyphs: `arrow-right`, `menu`, `x`, `check`, `chevron-down`, `external-link`.
+
+### QR codes
+
+One solid brand color (Blue, Navy, Ink or Sky) on plain white with a 4-block margin; square eyes; square blocks with some ends cut on a slant like the logo; no dots, gradients, black or center logos; always test-scan. Rules, examples and a generator in `qr/`.
 
 ---
 
@@ -149,7 +152,8 @@ All uploaded to this project (originals in `uploads/`):
 - `assets/backgrounds/`: grain (navy-sky, cyan-streak, cobalt-glow, cream-wave, midnight-arc, midnight-streak, blue-streak, midnight-beam), glass (glass-texture, fluted-glass, stacked-plates, ring, circles-dark, circles-light, panels-light, panes-dark, grid-light, diagonal-bars), fluid (blue-wave, blue-violet, liquid-glass, blue-swirl, sky-wave), fluted (blue-glow, wave-line), soft blobs (blue, cyan). Files are in `backgrounds/`
 - `assets/lines/`: wave-blue-01..03, wave-cyan-01, wave-black-01, wave-white-01..06, wave-white-wide-01..02
 - `assets/reference/`: original palette sheet
-- `assets/icons/brand/`: 32 RHM brand icons, 4 styles x 4 colors, 128px PNG (see ICONOGRAPHY)
+- `components/Icons/`: 77 RHM brand icons, 4 styles x 4 colors x 3 sizes (see ICONOGRAPHY)
+- `qr/`: QR code rules, examples in 4 colors and `make_qr.py`
 - `guidelines/`: specimen cards (colors, type, spacing, brand, content) + `audiences.md` persona messaging guide
 - `templates/client-one-pager/`: letter-size client one-pager for AEs, persona switch in Tweaks
 - `templates/graphics/`: 170 RHM-branded stock templates (4 presentation decks, 5 infographic sets, 9 poster sets) as PNG/JPG images + vector PDFs, plus 5 editable PowerPoint decks in `presentations/powerpoint/` and a link to the Figma Slides decks. Posters and covers have no text or logo. Open `templates/graphics/index.html` to browse; see its `README.md` for rules (replace lorem ipsum, keep logo as placed on slides, RHM internal use only)
