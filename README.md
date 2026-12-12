@@ -1,4 +1,31 @@
-[readme.md](https://github.com/user-attachments/files/33729583/readme.md)
+# RHM Staffing Solutions Brand Guide
+
+Everything you need to make on-brand RHM work: logo, colors, fonts, icons, backgrounds, QR codes, templates and rules. Paste this repo's link into an AI tool and tell it to follow the brand rules here.
+
+## Where things are
+
+| Folder | What's inside |
+|---|---|
+| `assets/logo/` | **The RHM logo.** Horizontal (main), stacked (secondary, including the profile picture) and the RHM icon. Read `assets/logo/README.md` before using it. |
+| `assets/icons/` | 77 brand icons in 4 styles, 4 colors and 3 sizes |
+| `assets/backgrounds/` | Grain, glass, fluid and fluted background images |
+| `assets/lines/` | Line-wave art (`source/` has the original artboards and the .ai file) |
+| `assets/qr/` | QR code rules and examples |
+| `assets/photos/` | Licensed Adobe Stock photos |
+| `assets/motion/` | The animated line ribbon (`line-wave.js`) |
+| `assets/reference/` | Original palette sheet and the repo thumbnail |
+| `fonts/` | RHM Title, RHM Subtitle, Josefin Sans, Google Sans |
+| `tokens/` + `styles.css` | Colors, type, spacing and effects as CSS |
+| `guidelines/` | Visual rule pages: brand, colors, type, spacing, content and audiences |
+| `templates/` | Figma Slides and PowerPoint decks, infographics, posters and the client one-pager. Open `templates/index.html` to browse |
+| `components/` | React UI components for websites |
+| `ui_kits/website/` | Website click-through built from the components |
+| `tools/` | Scripts that make icons and QR codes |
+| `docs/` | Notes on keeping this repo and the Claude design system in sync |
+| `SKILL.md` | Entry point for AI tools |
+
+---
+
 # RHM Staffing Solutions Design System
 
 Brand foundations, components and a website UI kit for **RHM Staffing Solutions**, a U.S. staffing firm with offices across the country.
@@ -25,11 +52,11 @@ Brand foundations, components and a website UI kit for **RHM Staffing Solutions*
 2. **Contractors** (job seekers): direct, plain, friendly.
 3. **Internal candidates / TA** (future recruiters and AEs): loud, bright, pop culture, Gen Z energy.
 
-The only product surface built here is a **marketing website** (`ui_kits/website/`). No existing site code, Figma or decks were provided.
+The only product surface built here is a **marketing website** (`ui_kits/website/`).
 
 ## Sources provided
 
-All uploaded to this project (originals in `uploads/`):
+All uploaded to this project (now sorted into `assets/`, `fonts/` and `tokens/`):
 
 - Logos: `RHM Blue Horizontal.png`, `White Horizontal.png`
 - Palette: `RHM Color Palette.jpeg` (Adobe Color export, 5 swatches)
@@ -75,7 +102,7 @@ All uploaded to this project (originals in `uploads/`):
 - "Top performers travel. On us."
 - "Future you says thanks."
 
-**Client collateral (AEs):** write to one buyer persona at a time: Hiring Manager, Department Director, HR / TA, Procurement, Finance, MSP Program Manager or Executive Sponsor. Lead with what that person cares about and cut what they don't (e.g. never pitch recruiting process to Finance or company history to a Hiring Manager). Full care / don't-care matrix in `guidelines/audiences.md`. Job seeker content leads with resume help, interview prep, offer negotiation and career growth. Internal hiring leads with earning potential, career path and culture.
+**Client collateral (AEs):** write to one buyer persona at a time: Hiring Manager, Department Director, HR / TA, Procurement, Finance, MSP Program Manager or Executive Sponsor. Lead with what that person cares about and cut what they don't (e.g. never pitch recruiting process to Finance or company history to a Hiring Manager). Full care / don't-care matrix in `guidelines/content/audiences.md`. Job seeker content leads with resume help, interview prep, offer negotiation and career growth. Internal hiring leads with earning potential, career path and culture.
 
 **CTAs:** short verb phrases. "Request talent", "Find a job", "Apply now", "Talk to a recruiter", "See open jobs". Avoid "Learn more" and "Submit".
 
@@ -123,7 +150,7 @@ All uploaded to this project (originals in `uploads/`):
 
 ## ICONOGRAPHY
 
-- **Brand icon set (use first).** 77 RHM icons in `components/Icons/` (see its README for the full list, rules and how to add more), also copied as 128px PNGs to `assets/icons/brand/<style>/<color>/<name>.png` in the design system.
+- **Brand icon set (use first).** 77 RHM icons in `assets/icons/<style>/<color>/<size>/<name>.png` (see `assets/icons/README.md` for the full list, rules and how to add more). The Claude design system has the 128px copies at `assets/icons/brand/<style>/<color>/<name>.png`.
   - Styles: `line` (outline only), `solid-circle`, `solid-square`, `tinted-square` (icon on a light tint of its color).
   - Colors: `blue`, `navy`, `sky`, `white`. Use `white` only on dark or photo backgrounds.
   - Groups: **benefits**, **careers**, **client**, **contact** (now with website, calendar, mobile, text, QR code, LinkedIn, Facebook, Instagram), **culture** (teamwork, leadership, growth, development, mentorship, recognition, goals, ideas, community, celebration), **industry** (now 22, adding warehouse, transportation, forklift, electrical, welding, machining, maintenance, quality control, pharmaceuticals, healthcare, office and administrative, IT, automotive, energy, food production), **screening** (now with background check and drug test).
@@ -137,33 +164,35 @@ All uploaded to this project (originals in `uploads/`):
 
 ### QR codes
 
-One solid brand color (Blue, Navy, Ink or Sky) on plain white with a 4-block margin; square eyes; square blocks with some ends cut on a slant like the logo; no dots, gradients, black or center logos; always test-scan. Rules, examples and a generator in `qr/`.
+One solid brand color. Blue, Navy and Ink go on plain white. **Sky always goes on a dark background (Navy or Ink), never on white or gray.** Keep a 4-block margin; square eyes; square blocks with some ends cut on a slant like the logo; no dots, gradients, black or center logos; always test-scan. Rules and examples in `assets/qr/`, generator in `tools/make_qr.py`.
 
 ---
 
 ## Index
 
 - `styles.css`: entry point (imports only)
-- `tokens/`: `fonts.css`, `colors.css`, `typography.css`, `spacing.css`, `base.css`
+- `tokens/`: `fonts.css`, `colors.css`, `typography.css`, `spacing.css`, `base.css`, `glass.css`
 - `fonts/`: RHM_Title, RHM Subtitle (regular + italic), Josefin Sans, Google Sans (TTF)
 - `assets/motion/line-wave.js`: `<rhm-line-wave>` animated line ribbon (signature loop)
 - `tokens/effects.css`: parallelogram clips, edge-fade masks, loop keyframes + utility classes
-- `logo/`: horizontal logo (main) `rhm-horizontal-blue.png`, `rhm-horizontal-white.png` and its Illustrator source `RHM_Staffing_Solutions_Horizontal_Logo.ai`; stacked logo (secondary) in Solid Blue, Solid Blue on white, Dark Navy, Black and White. `logo/icon/`: the RHM icon (mark only), used only where the full logo is too small to read. See `logo/README.md` for which to use where
-- `assets/backgrounds/`: grain (navy-sky, cyan-streak, cobalt-glow, cream-wave, midnight-arc, midnight-streak, blue-streak, midnight-beam), glass (glass-texture, fluted-glass, stacked-plates, ring, circles-dark, circles-light, panels-light, panes-dark, grid-light, diagonal-bars), fluid (blue-wave, blue-violet, liquid-glass, blue-swirl, sky-wave), fluted (blue-glow, wave-line), soft blobs (blue, cyan). Files are in `backgrounds/`
-- `assets/lines/`: wave-blue-01..03, wave-cyan-01, wave-black-01, wave-white-01..06, wave-white-wide-01..02
-- `assets/reference/`: original palette sheet
-- `components/Icons/`: 77 RHM brand icons, 4 styles x 4 colors x 3 sizes (see ICONOGRAPHY)
-- `qr/`: QR code rules, examples in 4 colors and `make_qr.py`
-- `guidelines/`: specimen cards (colors, type, spacing, brand, content) + `audiences.md` persona messaging guide
+- `assets/logo/`: horizontal logo (main) `rhm-horizontal-blue.png`, `rhm-horizontal-white.png` and its Illustrator source `RHM_Staffing_Solutions_Horizontal_Logo.ai`; stacked logo (secondary) in Solid Blue, Solid Blue on white, Dark Navy, Black and White. `assets/logo/icon/`: the RHM icon (mark only), used only where the full logo is too small to read. See `assets/logo/README.md` for which to use where
+- `assets/backgrounds/`: grain (navy-sky, cyan-streak, cobalt-glow, cream-wave, midnight-arc, midnight-streak, blue-streak, midnight-beam), glass (glass-texture, fluted-glass, stacked-plates, ring, circles-dark, circles-light, panels-light, panes-dark, grid-light, diagonal-bars), fluid (blue-wave, blue-violet, liquid-glass, blue-swirl, sky-wave), fluted (blue-glow, wave-line), soft blobs (blue, cyan)
+- `assets/lines/`: wave-blue-01..03, wave-cyan-01, wave-black-01, wave-white-01..06, wave-white-wide-01..02. `assets/lines/source/`: original artboards and `FLowing Lines.ai`
+- `assets/reference/`: original palette sheet, repo thumbnail
+- `assets/photos/`: licensed Adobe Stock photos
+- `assets/icons/`: 77 RHM brand icons, 4 styles x 4 colors x 3 sizes (see ICONOGRAPHY)
+- `assets/qr/`: QR code rules and examples (Sky only on Navy or Ink)
+- `tools/`: `make_icons.py`, `icon_list.py`, `make_qr.py`
+- `guidelines/`: specimen cards (colors, type, spacing, brand, content, icons) + `content/audiences.md` persona messaging guide
 - `templates/client-one-pager/`: letter-size client one-pager for AEs, persona switch in Tweaks
-- `templates/graphics/`: 170 RHM-branded stock templates (4 presentation decks, 5 infographic sets, 9 poster sets) as PNG/JPG images + vector PDFs, plus 5 editable PowerPoint decks in `presentations/powerpoint/` and a link to the Figma Slides decks. Posters and covers have no text or logo. Open `templates/graphics/index.html` to browse; see its `README.md` for rules (replace lorem ipsum, keep logo as placed on slides, RHM internal use only)
+- `templates/`: 4 Figma Slides decks (example slides in `presentations/figma/`, links in `README.md`), 5 editable PowerPoint decks in `presentations/powerpoint/`, 5 infographic sets and 9 poster sets (no text or logo) as PNG/JPG + vector PDFs. Open `templates/index.html` to browse; see its `README.md` for rules (make a copy of a Figma deck first, replace lorem ipsum, keep the logo as placed, RHM internal use only)
 - `components/`: React primitives (below)
 - `ui_kits/website/`: marketing site click-through
 - `SKILL.md`: agent skill entry
 
 ### Components
 
-- **brand/**: `Logo`, `Icon`, `SectionHeading`
+- **brand/**: `Logo`, `Icon`, `SectionHeading`, `LiquidGlass`
 - **actions/**: `Button`, `IconButton`
 - **forms/**: `Input`, `Select`, `Checkbox`, `Radio`, `Switch`
 - **display/**: `Card`, `Badge`, `Tag`

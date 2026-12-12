@@ -1,0 +1,834 @@
+{
+ "sets": {
+  "posters-bold-type": {
+   "title": "Bold type posters",
+   "kind": "posters",
+   "count": 4,
+   "source": "AdobeStock_1691251067_RHM.ai",
+   "adobe_stock_id": "1691251067",
+   "items": [
+    {
+     "name": "posters-bold-type-01",
+     "image": "posters/posters-bold-type/posters-bold-type-01.jpg",
+     "pdf": "posters/posters-bold-type/posters-bold-type-01.pdf",
+     "thumb": "posters/posters-bold-type/thumbs/posters-bold-type-01.jpg",
+     "ratio": 1.789
+    },
+    {
+     "name": "posters-bold-type-02",
+     "image": "posters/posters-bold-type/posters-bold-type-02.jpg",
+     "pdf": "posters/posters-bold-type/posters-bold-type-02.pdf",
+     "thumb": "posters/posters-bold-type/thumbs/posters-bold-type-02.jpg",
+     "ratio": 0.681
+    },
+    {
+     "name": "posters-bold-type-03",
+     "image": "posters/posters-bold-type/posters-bold-type-03.jpg",
+     "pdf": "posters/posters-bold-type/posters-bold-type-03.pdf",
+     "thumb": "posters/posters-bold-type/thumbs/posters-bold-type-03.jpg",
+     "ratio": 0.608
+    },
+    {
+     "name": "posters-bold-type-04",
+     "image": "posters/posters-bold-type/posters-bold-type-04.jpg",
+     "pdf": "posters/posters-bold-type/posters-bold-type-04.pdf",
+     "thumb": "posters/posters-bold-type/thumbs/posters-bold-type-04.jpg",
+     "ratio": 0.67
+    }
+   ]
+  },
+  "posters-dark-geometric": {
+   "title": "Dark geometric posters",
+   "kind": "posters",
+   "count": 4,
+   "source": "AdobeStock_1949525047_RHM.ai",
+   "adobe_stock_id": "1949525047",
+   "items": [
+    {
+     "name": "posters-dark-geometric-01",
+     "image": "posters/posters-dark-geometric/posters-dark-geometric-01.jpg",
+     "pdf": "posters/posters-dark-geometric/posters-dark-geometric-01.pdf",
+     "thumb": "posters/posters-dark-geometric/thumbs/posters-dark-geometric-01.jpg",
+     "ratio": 0.725
+    },
+    {
+     "name": "posters-dark-geometric-02",
+     "image": "posters/posters-dark-geometric/posters-dark-geometric-02.jpg",
+     "pdf": "posters/posters-dark-geometric/posters-dark-geometric-02.pdf",
+     "thumb": "posters/posters-dark-geometric/thumbs/posters-dark-geometric-02.jpg",
+     "ratio": 0.725
+    },
+    {
+     "name": "posters-dark-geometric-03",
+     "image": "posters/posters-dark-geometric/posters-dark-geometric-03.jpg",
+     "pdf": "posters/posters-dark-geometric/posters-dark-geometric-03.pdf",
+     "thumb": "posters/posters-dark-geometric/thumbs/posters-dark-geometric-03.jpg",
+     "ratio": 0.727
+    },
+    {
+     "name": "posters-dark-geometric-04",
+     "image": "posters/posters-dark-geometric/posters-dark-geometric-04.jpg",
+     "pdf": "posters/posters-dark-geometric/posters-dark-geometric-04.pdf",
+     "thumb": "posters/posters-dark-geometric/thumbs/posters-dark-geometric-04.jpg",
+     "ratio": 0.727
+    }
+   ]
+  },
+  "posters-soft-glow": {
+   "title": "Soft glow posters",
+   "kind": "posters",
+   "count": 4,
+   "source": "AdobeStock_2002707115_RHM.ai",
+   "adobe_stock_id": "2002707115",
+   "items": [
+    {
+     "name": "posters-soft-glow-01",
+     "image": "posters/posters-soft-glow/posters-soft-glow-01.jpg",
+     "pdf": "posters/posters-soft-glow/posters-soft-glow-01.pdf",
+     "thumb": "posters/posters-soft-glow/thumbs/posters-soft-glow-01.jpg",
+     "ratio": 0.725
+    },
+    {
+     "name": "posters-soft-glow-02",
+     "image": "posters/posters-soft-glow/posters-soft-glow-02.jpg",
+     "pdf": "posters/posters-soft-glow/posters-soft-glow-02.pdf",
+     "thumb": "posters/posters-soft-glow/thumbs/posters-soft-glow-02.jpg",
+     "ratio": 0.725
+    },
+    {
+     "name": "posters-soft-glow-03",
+     "image": "posters/posters-soft-glow/posters-soft-glow-03.jpg",
+     "pdf": "posters/posters-soft-glow/posters-soft-glow-03.pdf",
+     "thumb": "posters/posters-soft-glow/thumbs/posters-soft-glow-03.jpg",
+     "ratio": 0.727
+    },
+    {
+     "name": "posters-soft-glow-04",
+     "image": "posters/posters-soft-glow/posters-soft-glow-04.jpg",
+     "pdf": "posters/posters-soft-glow/posters-soft-glow-04.pdf",
+     "thumb": "posters/posters-soft-glow/thumbs/posters-soft-glow-04.jpg",
+     "ratio": 0.727
+    }
+   ]
+  },
+  "posters-light-beams": {
+   "title": "Light beam posters",
+   "kind": "posters",
+   "count": 4,
+   "source": "AdobeStock_2018680466_RHM.ai",
+   "adobe_stock_id": "2018680466",
+   "items": [
+    {
+     "name": "posters-light-beams-01",
+     "image": "posters/posters-light-beams/posters-light-beams-01.jpg",
+     "pdf": "posters/posters-light-beams/posters-light-beams-01.pdf",
+     "thumb": "posters/posters-light-beams/thumbs/posters-light-beams-01.jpg",
+     "ratio": 0.726
+    },
+    {
+     "name": "posters-light-beams-02",
+     "image": "posters/posters-light-beams/posters-light-beams-02.jpg",
+     "pdf": "posters/posters-light-beams/posters-light-beams-02.pdf",
+     "thumb": "posters/posters-light-beams/thumbs/posters-light-beams-02.jpg",
+     "ratio": 0.726
+    },
+    {
+     "name": "posters-light-beams-03",
+     "image": "posters/posters-light-beams/posters-light-beams-03.jpg",
+     "pdf": "posters/posters-light-beams/posters-light-beams-03.pdf",
+     "thumb": "posters/posters-light-beams/thumbs/posters-light-beams-03.jpg",
+     "ratio": 0.726
+    },
+    {
+     "name": "posters-light-beams-04",
+     "image": "posters/posters-light-beams/posters-light-beams-04.jpg",
+     "pdf": "posters/posters-light-beams/posters-light-beams-04.pdf",
+     "thumb": "posters/posters-light-beams/thumbs/posters-light-beams-04.jpg",
+     "ratio": 0.727
+    }
+   ]
+  },
+  "posters-glass-outline": {
+   "title": "Glass outline posters",
+   "kind": "posters",
+   "count": 4,
+   "source": "AdobeStock_2018681588_RHM.ai",
+   "adobe_stock_id": "2018681588",
+   "items": [
+    {
+     "name": "posters-glass-outline-01",
+     "image": "posters/posters-glass-outline/posters-glass-outline-01.jpg",
+     "pdf": "posters/posters-glass-outline/posters-glass-outline-01.pdf",
+     "thumb": "posters/posters-glass-outline/thumbs/posters-glass-outline-01.jpg",
+     "ratio": 0.714
+    },
+    {
+     "name": "posters-glass-outline-02",
+     "image": "posters/posters-glass-outline/posters-glass-outline-02.jpg",
+     "pdf": "posters/posters-glass-outline/posters-glass-outline-02.pdf",
+     "thumb": "posters/posters-glass-outline/thumbs/posters-glass-outline-02.jpg",
+     "ratio": 0.716
+    },
+    {
+     "name": "posters-glass-outline-03",
+     "image": "posters/posters-glass-outline/posters-glass-outline-03.jpg",
+     "pdf": "posters/posters-glass-outline/posters-glass-outline-03.pdf",
+     "thumb": "posters/posters-glass-outline/thumbs/posters-glass-outline-03.jpg",
+     "ratio": 0.716
+    },
+    {
+     "name": "posters-glass-outline-04",
+     "image": "posters/posters-glass-outline/posters-glass-outline-04.jpg",
+     "pdf": "posters/posters-glass-outline/posters-glass-outline-04.pdf",
+     "thumb": "posters/posters-glass-outline/thumbs/posters-glass-outline-04.jpg",
+     "ratio": 0.716
+    }
+   ]
+  },
+  "posters-numbered-curves": {
+   "title": "Numbered curve posters",
+   "kind": "posters",
+   "count": 5,
+   "source": "AdobeStock_2060157856_RHM.ai",
+   "adobe_stock_id": "2060157856",
+   "items": [
+    {
+     "name": "posters-numbered-curves-01",
+     "image": "posters/posters-numbered-curves/posters-numbered-curves-01.jpg",
+     "pdf": "posters/posters-numbered-curves/posters-numbered-curves-01.pdf",
+     "thumb": "posters/posters-numbered-curves/thumbs/posters-numbered-curves-01.jpg",
+     "ratio": 0.69
+    },
+    {
+     "name": "posters-numbered-curves-02",
+     "image": "posters/posters-numbered-curves/posters-numbered-curves-02.jpg",
+     "pdf": "posters/posters-numbered-curves/posters-numbered-curves-02.pdf",
+     "thumb": "posters/posters-numbered-curves/thumbs/posters-numbered-curves-02.jpg",
+     "ratio": 0.69
+    },
+    {
+     "name": "posters-numbered-curves-03",
+     "image": "posters/posters-numbered-curves/posters-numbered-curves-03.jpg",
+     "pdf": "posters/posters-numbered-curves/posters-numbered-curves-03.pdf",
+     "thumb": "posters/posters-numbered-curves/thumbs/posters-numbered-curves-03.jpg",
+     "ratio": 0.69
+    },
+    {
+     "name": "posters-numbered-curves-04",
+     "image": "posters/posters-numbered-curves/posters-numbered-curves-04.jpg",
+     "pdf": "posters/posters-numbered-curves/posters-numbered-curves-04.pdf",
+     "thumb": "posters/posters-numbered-curves/thumbs/posters-numbered-curves-04.jpg",
+     "ratio": 0.69
+    },
+    {
+     "name": "posters-numbered-curves-05",
+     "image": "posters/posters-numbered-curves/posters-numbered-curves-05.jpg",
+     "pdf": "posters/posters-numbered-curves/posters-numbered-curves-05.pdf",
+     "thumb": "posters/posters-numbered-curves/thumbs/posters-numbered-curves-05.jpg",
+     "ratio": 0.69
+    }
+   ]
+  },
+  "posters-stripes-rings": {
+   "title": "Stripes and rings posters",
+   "kind": "posters",
+   "count": 5,
+   "source": "AdobeStock_2060157912_RHM.ai",
+   "adobe_stock_id": "2060157912",
+   "items": [
+    {
+     "name": "posters-stripes-rings-01",
+     "image": "posters/posters-stripes-rings/posters-stripes-rings-01.jpg",
+     "pdf": "posters/posters-stripes-rings/posters-stripes-rings-01.pdf",
+     "thumb": "posters/posters-stripes-rings/thumbs/posters-stripes-rings-01.jpg",
+     "ratio": 0.713
+    },
+    {
+     "name": "posters-stripes-rings-02",
+     "image": "posters/posters-stripes-rings/posters-stripes-rings-02.jpg",
+     "pdf": "posters/posters-stripes-rings/posters-stripes-rings-02.pdf",
+     "thumb": "posters/posters-stripes-rings/thumbs/posters-stripes-rings-02.jpg",
+     "ratio": 0.713
+    },
+    {
+     "name": "posters-stripes-rings-03",
+     "image": "posters/posters-stripes-rings/posters-stripes-rings-03.jpg",
+     "pdf": "posters/posters-stripes-rings/posters-stripes-rings-03.pdf",
+     "thumb": "posters/posters-stripes-rings/thumbs/posters-stripes-rings-03.jpg",
+     "ratio": 0.713
+    },
+    {
+     "name": "posters-stripes-rings-04",
+     "image": "posters/posters-stripes-rings/posters-stripes-rings-04.jpg",
+     "pdf": "posters/posters-stripes-rings/posters-stripes-rings-04.pdf",
+     "thumb": "posters/posters-stripes-rings/thumbs/posters-stripes-rings-04.jpg",
+     "ratio": 0.713
+    },
+    {
+     "name": "posters-stripes-rings-05",
+     "image": "posters/posters-stripes-rings/posters-stripes-rings-05.jpg",
+     "pdf": "posters/posters-stripes-rings/posters-stripes-rings-05.pdf",
+     "thumb": "posters/posters-stripes-rings/thumbs/posters-stripes-rings-05.jpg",
+     "ratio": 0.713
+    }
+   ]
+  },
+  "posters-rounded-blocks": {
+   "title": "Rounded block posters",
+   "kind": "posters",
+   "count": 5,
+   "source": "AdobeStock_2070546000_RHM.ai",
+   "adobe_stock_id": "2070546000",
+   "items": [
+    {
+     "name": "posters-rounded-blocks-01",
+     "image": "posters/posters-rounded-blocks/posters-rounded-blocks-01.jpg",
+     "pdf": "posters/posters-rounded-blocks/posters-rounded-blocks-01.pdf",
+     "thumb": "posters/posters-rounded-blocks/thumbs/posters-rounded-blocks-01.jpg",
+     "ratio": 0.725
+    },
+    {
+     "name": "posters-rounded-blocks-02",
+     "image": "posters/posters-rounded-blocks/posters-rounded-blocks-02.jpg",
+     "pdf": "posters/posters-rounded-blocks/posters-rounded-blocks-02.pdf",
+     "thumb": "posters/posters-rounded-blocks/thumbs/posters-rounded-blocks-02.jpg",
+     "ratio": 0.727
+    },
+    {
+     "name": "posters-rounded-blocks-03",
+     "image": "posters/posters-rounded-blocks/posters-rounded-blocks-03.jpg",
+     "pdf": "posters/posters-rounded-blocks/posters-rounded-blocks-03.pdf",
+     "thumb": "posters/posters-rounded-blocks/thumbs/posters-rounded-blocks-03.jpg",
+     "ratio": 0.725
+    },
+    {
+     "name": "posters-rounded-blocks-04",
+     "image": "posters/posters-rounded-blocks/posters-rounded-blocks-04.jpg",
+     "pdf": "posters/posters-rounded-blocks/posters-rounded-blocks-04.pdf",
+     "thumb": "posters/posters-rounded-blocks/thumbs/posters-rounded-blocks-04.jpg",
+     "ratio": 0.727
+    },
+    {
+     "name": "posters-rounded-blocks-05",
+     "image": "posters/posters-rounded-blocks/posters-rounded-blocks-05.jpg",
+     "pdf": "posters/posters-rounded-blocks/posters-rounded-blocks-05.pdf",
+     "thumb": "posters/posters-rounded-blocks/thumbs/posters-rounded-blocks-05.jpg",
+     "ratio": 0.727
+    }
+   ]
+  },
+  "posters-glass-spheres": {
+   "title": "Glass sphere posters",
+   "kind": "posters",
+   "count": 5,
+   "source": "AdobeStock_2089636382_RHM.ai",
+   "adobe_stock_id": "2089636382",
+   "items": [
+    {
+     "name": "posters-glass-spheres-01",
+     "image": "posters/posters-glass-spheres/posters-glass-spheres-01.jpg",
+     "pdf": "posters/posters-glass-spheres/posters-glass-spheres-01.pdf",
+     "thumb": "posters/posters-glass-spheres/thumbs/posters-glass-spheres-01.jpg",
+     "ratio": 0.707
+    },
+    {
+     "name": "posters-glass-spheres-02",
+     "image": "posters/posters-glass-spheres/posters-glass-spheres-02.jpg",
+     "pdf": "posters/posters-glass-spheres/posters-glass-spheres-02.pdf",
+     "thumb": "posters/posters-glass-spheres/thumbs/posters-glass-spheres-02.jpg",
+     "ratio": 0.709
+    },
+    {
+     "name": "posters-glass-spheres-03",
+     "image": "posters/posters-glass-spheres/posters-glass-spheres-03.jpg",
+     "pdf": "posters/posters-glass-spheres/posters-glass-spheres-03.pdf",
+     "thumb": "posters/posters-glass-spheres/thumbs/posters-glass-spheres-03.jpg",
+     "ratio": 0.709
+    },
+    {
+     "name": "posters-glass-spheres-04",
+     "image": "posters/posters-glass-spheres/posters-glass-spheres-04.jpg",
+     "pdf": "posters/posters-glass-spheres/posters-glass-spheres-04.pdf",
+     "thumb": "posters/posters-glass-spheres/thumbs/posters-glass-spheres-04.jpg",
+     "ratio": 0.709
+    },
+    {
+     "name": "posters-glass-spheres-05",
+     "image": "posters/posters-glass-spheres/posters-glass-spheres-05.jpg",
+     "pdf": "posters/posters-glass-spheres/posters-glass-spheres-05.pdf",
+     "thumb": "posters/posters-glass-spheres/thumbs/posters-glass-spheres-05.jpg",
+     "ratio": 0.709
+    }
+   ]
+  },
+  "infographic-block-tower": {
+   "title": "Block tower growth infographic",
+   "kind": "infographics",
+   "count": 1,
+   "source": "AdobeStock_2006874238_RHM.ai",
+   "adobe_stock_id": "2006874238",
+   "items": [
+    {
+     "name": "infographic-block-tower-01",
+     "image": "infographics/infographic-block-tower/infographic-block-tower-01.png",
+     "pdf": "infographics/infographic-block-tower/infographic-block-tower-01.pdf",
+     "thumb": "infographics/infographic-block-tower/thumbs/infographic-block-tower-01.jpg",
+     "ratio": 1.0
+    }
+   ]
+  },
+  "infographic-project-progress": {
+   "title": "Project progress infographic",
+   "kind": "infographics",
+   "count": 1,
+   "source": "AdobeStock_2097783416_RHM.ai",
+   "adobe_stock_id": "2097783416",
+   "items": [
+    {
+     "name": "infographic-project-progress-01",
+     "image": "infographics/infographic-project-progress/infographic-project-progress-01.png",
+     "pdf": "infographics/infographic-project-progress/infographic-project-progress-01.pdf",
+     "thumb": "infographics/infographic-project-progress/thumbs/infographic-project-progress-01.jpg",
+     "ratio": 1.778
+    }
+   ]
+  },
+  "infographic-elements-kit": {
+   "title": "Infographic elements kit",
+   "kind": "infographics",
+   "count": 4,
+   "source": "AdobeStock_300708488_RHM.ai",
+   "adobe_stock_id": "300708488",
+   "items": [
+    {
+     "name": "infographic-elements-kit-01",
+     "image": "infographics/infographic-elements-kit/infographic-elements-kit-01.png",
+     "pdf": "infographics/infographic-elements-kit/infographic-elements-kit-01.pdf",
+     "thumb": "infographics/infographic-elements-kit/thumbs/infographic-elements-kit-01.jpg",
+     "ratio": 0.35
+    },
+    {
+     "name": "infographic-elements-kit-02",
+     "image": "infographics/infographic-elements-kit/infographic-elements-kit-02.png",
+     "pdf": "infographics/infographic-elements-kit/infographic-elements-kit-02.pdf",
+     "thumb": "infographics/infographic-elements-kit/thumbs/infographic-elements-kit-02.jpg",
+     "ratio": 0.349
+    },
+    {
+     "name": "infographic-elements-kit-03",
+     "image": "infographics/infographic-elements-kit/infographic-elements-kit-03.png",
+     "pdf": "infographics/infographic-elements-kit/infographic-elements-kit-03.pdf",
+     "thumb": "infographics/infographic-elements-kit/thumbs/infographic-elements-kit-03.jpg",
+     "ratio": 0.35
+    },
+    {
+     "name": "infographic-elements-kit-04",
+     "image": "infographics/infographic-elements-kit/infographic-elements-kit-04.png",
+     "pdf": "infographics/infographic-elements-kit/infographic-elements-kit-04.pdf",
+     "thumb": "infographics/infographic-elements-kit/thumbs/infographic-elements-kit-04.jpg",
+     "ratio": 0.349
+    }
+   ]
+  },
+  "infographic-challenges-strategy": {
+   "title": "Challenges and strategy infographics",
+   "kind": "infographics",
+   "count": 20,
+   "source": "AdobeStock_1896116591_RHM.ai",
+   "adobe_stock_id": "1896116591",
+   "items": [
+    {
+     "name": "infographic-challenges-strategy-01",
+     "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-01.png",
+     "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-01.pdf",
+     "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-01.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-challenges-strategy-02",
+     "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-02.png",
+     "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-02.pdf",
+     "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-02.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-challenges-strategy-03",
+     "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-03.png",
+     "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-03.pdf",
+     "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-03.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-challenges-strategy-04",
+     "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-04.png",
+     "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-04.pdf",
+     "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-04.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-challenges-strategy-05",
+     "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-05.png",
+     "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-05.pdf",
+     "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-05.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-challenges-strategy-06",
+     "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-06.png",
+     "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-06.pdf",
+     "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-06.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-challenges-strategy-07",
+     "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-07.png",
+     "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-07.pdf",
+     "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-07.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-challenges-strategy-08",
+     "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-08.png",
+     "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-08.pdf",
+     "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-08.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-challenges-strategy-09",
+     "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-09.png",
+     "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-09.pdf",
+     "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-09.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-challenges-strategy-10",
+     "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-10.png",
+     "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-10.pdf",
+     "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-10.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-challenges-strategy-11",
+     "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-11.png",
+     "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-11.pdf",
+     "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-11.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-challenges-strategy-12",
+     "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-12.png",
+     "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-12.pdf",
+     "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-12.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-challenges-strategy-13",
+     "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-13.png",
+     "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-13.pdf",
+     "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-13.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-challenges-strategy-14",
+     "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-14.png",
+     "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-14.pdf",
+     "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-14.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-challenges-strategy-15",
+     "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-15.png",
+     "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-15.pdf",
+     "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-15.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-challenges-strategy-16",
+     "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-16.png",
+     "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-16.pdf",
+     "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-16.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-challenges-strategy-17",
+     "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-17.png",
+     "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-17.pdf",
+     "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-17.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-challenges-strategy-18",
+     "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-18.png",
+     "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-18.pdf",
+     "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-18.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-challenges-strategy-19",
+     "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-19.png",
+     "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-19.pdf",
+     "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-19.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-challenges-strategy-20",
+     "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-20.png",
+     "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-20.pdf",
+     "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-20.jpg",
+     "ratio": 1.778
+    }
+   ]
+  },
+  "infographic-success-roadmap": {
+   "title": "Success roadmap infographics",
+   "kind": "infographics",
+   "count": 22,
+   "source": "AdobeStock_1995861958_RHM.ai",
+   "adobe_stock_id": "1995861958",
+   "items": [
+    {
+     "name": "infographic-success-roadmap-01",
+     "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-01.png",
+     "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-01.pdf",
+     "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-01.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-success-roadmap-02",
+     "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-02.png",
+     "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-02.pdf",
+     "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-02.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-success-roadmap-03",
+     "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-03.png",
+     "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-03.pdf",
+     "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-03.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-success-roadmap-04",
+     "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-04.png",
+     "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-04.pdf",
+     "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-04.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-success-roadmap-05",
+     "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-05.png",
+     "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-05.pdf",
+     "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-05.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-success-roadmap-06",
+     "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-06.png",
+     "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-06.pdf",
+     "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-06.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-success-roadmap-07",
+     "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-07.png",
+     "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-07.pdf",
+     "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-07.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-success-roadmap-08",
+     "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-08.png",
+     "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-08.pdf",
+     "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-08.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-success-roadmap-09",
+     "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-09.png",
+     "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-09.pdf",
+     "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-09.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-success-roadmap-10",
+     "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-10.png",
+     "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-10.pdf",
+     "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-10.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-success-roadmap-11",
+     "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-11.png",
+     "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-11.pdf",
+     "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-11.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-success-roadmap-12",
+     "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-12.png",
+     "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-12.pdf",
+     "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-12.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-success-roadmap-13",
+     "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-13.png",
+     "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-13.pdf",
+     "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-13.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-success-roadmap-14",
+     "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-14.png",
+     "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-14.pdf",
+     "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-14.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-success-roadmap-15",
+     "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-15.png",
+     "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-15.pdf",
+     "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-15.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-success-roadmap-16",
+     "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-16.png",
+     "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-16.pdf",
+     "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-16.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-success-roadmap-17",
+     "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-17.png",
+     "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-17.pdf",
+     "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-17.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-success-roadmap-18",
+     "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-18.png",
+     "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-18.pdf",
+     "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-18.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-success-roadmap-19",
+     "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-19.png",
+     "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-19.pdf",
+     "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-19.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-success-roadmap-20",
+     "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-20.png",
+     "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-20.pdf",
+     "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-20.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-success-roadmap-21",
+     "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-21.png",
+     "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-21.pdf",
+     "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-21.jpg",
+     "ratio": 1.778
+    },
+    {
+     "name": "infographic-success-roadmap-22",
+     "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-22.png",
+     "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-22.pdf",
+     "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-22.jpg",
+     "ratio": 1.778
+    }
+   ]
+  }
+ },
+ "figma_presentations_folder": "https://www.figma.com/files/team/1580635102958854273/folder/710258013",
+ "powerpoint": [
+  {
+   "name": "RHM_Presentation_Template",
+   "title": "RHM presentation template",
+   "slides": 30,
+   "file": "presentations/powerpoint/RHM_Presentation_Template.pptx",
+   "cover": "presentations/powerpoint/covers/RHM_Presentation_Template.jpg"
+  },
+  {
+   "name": "RHM_Infographics_Library",
+   "title": "RHM infographics library",
+   "slides": 79,
+   "file": "presentations/powerpoint/RHM_Infographics_Library.pptx",
+   "cover": "presentations/powerpoint/covers/RHM_Infographics_Library.jpg"
+  },
+  {
+   "name": "Template_002",
+   "title": "Template 002",
+   "slides": 11,
+   "file": "presentations/powerpoint/Template_002.pptx",
+   "cover": "presentations/powerpoint/covers/Template_002.jpg"
+  },
+  {
+   "name": "Template_005",
+   "title": "Template 005",
+   "slides": 8,
+   "file": "presentations/powerpoint/Template_005.pptx",
+   "cover": "presentations/powerpoint/covers/Template_005.jpg"
+  },
+  {
+   "name": "Template_006",
+   "title": "Template 006",
+   "slides": 22,
+   "file": "presentations/powerpoint/Template_006.pptx",
+   "cover": "presentations/powerpoint/covers/Template_006.jpg"
+  }
+ ],
+ "figma_slides": [
+  {
+   "title": "Comparison deck",
+   "url": "https://www.figma.com/slides/kUNuzkVHZOaxOvhwLmPGTg",
+   "slides": 20,
+   "adobe_stock_id": "2205877837",
+   "previews": [
+    "presentations/figma/comparison-01.jpg",
+    "presentations/figma/comparison-02.jpg",
+    "presentations/figma/comparison-03.jpg",
+    "presentations/figma/comparison-04.jpg"
+   ]
+  },
+  {
+   "title": "Agriculture deck (Template-000)",
+   "url": "https://www.figma.com/slides/HUIuPd1RrNzklpIu1BXpPA",
+   "slides": 20,
+   "adobe_stock_id": "2164548990",
+   "previews": [
+    "presentations/figma/agriculture-01.jpg",
+    "presentations/figma/agriculture-02.jpg",
+    "presentations/figma/agriculture-03.jpg",
+    "presentations/figma/agriculture-04.jpg"
+   ]
+  },
+  {
+   "title": "Corporate overview deck",
+   "url": "https://www.figma.com/slides/4kRuyxI5okgyoXyapi1JhQ",
+   "slides": 20,
+   "adobe_stock_id": "2081034142",
+   "previews": [
+    "presentations/figma/corporate-overview-01.jpg",
+    "presentations/figma/corporate-overview-02.jpg",
+    "presentations/figma/corporate-overview-03.jpg",
+    "presentations/figma/corporate-overview-04.jpg"
+   ]
+  },
+  {
+   "title": "Business presentation deck (dark)",
+   "url": "https://www.figma.com/slides/Qb351UudUotl3ru3igsHVQ",
+   "slides": 20,
+   "adobe_stock_id": "2074123569",
+   "previews": [
+    "presentations/figma/business-presentation-01.jpg",
+    "presentations/figma/business-presentation-02.jpg",
+    "presentations/figma/business-presentation-03.jpg",
+    "presentations/figma/business-presentation-04.jpg"
+   ]
+  }
+ ]
+}
