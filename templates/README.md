@@ -59,6 +59,8 @@ Download from `presentations/powerpoint/`. Titles use Bahnschrift Condensed, hea
 | Template 002 | 11 | [`Template_002.pptx`](presentations/powerpoint/Template_002.pptx) |
 | Template 005 | 8 | [`Template_005.pptx`](presentations/powerpoint/Template_005.pptx) |
 | Template 006 | 22 | [`Template_006.pptx`](presentations/powerpoint/Template_006.pptx) |
+| Template 010 (business plan) | 20 | [`Template_010.pptx`](presentations/powerpoint/Template_010.pptx) |
+| Template 011 (quarterly business review) | 19 | [`Template_011.pptx`](presentations/powerpoint/Template_011.pptx) |
 
 
 ## Flyers

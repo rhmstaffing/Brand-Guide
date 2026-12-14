@@ -784,6 +784,22 @@
    "slides": 22,
    "file": "presentations/powerpoint/Template_006.pptx",
    "cover": "presentations/powerpoint/covers/Template_006.jpg"
+  },
+  {
+   "name": "Template_010",
+   "title": "Template 010",
+   "slides": 20,
+   "file": "presentations/powerpoint/Template_010.pptx",
+   "cover": "presentations/powerpoint/covers/Template_010.jpg",
+   "about": "Business plan"
+  },
+  {
+   "name": "Template_011",
+   "title": "Template 011",
+   "slides": 19,
+   "file": "presentations/powerpoint/Template_011.pptx",
+   "cover": "presentations/powerpoint/covers/Template_011.jpg",
+   "about": "Quarterly business review"
   }
  ],
  "figma_slides": [

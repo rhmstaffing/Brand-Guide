@@ -186,7 +186,7 @@ Heavy contrast only, or a camera won't read it: Navy, Blue or Ink on plain white
 - `tools/`: `make_icons.py`, `icon_list.py`, `make_qr.py`
 - `guidelines/`: specimen cards (colors, type, spacing, brand, content, icons) + `content/audiences.md` persona messaging guide
 - `templates/client-one-pager/`: letter-size client one-pager for AEs, persona switch in Tweaks
-- `templates/`: 4 Figma Slides decks (example slides in `presentations/figma/`, links in `README.md`), 5 editable PowerPoint decks in `presentations/powerpoint/`, 5 infographic sets and 9 poster sets (no text or logo) as PNG/JPG + vector PDFs. Open `templates/index.html` to browse; see its `README.md` for rules (make a copy of a Figma deck first, replace lorem ipsum, keep the logo as placed, RHM internal use only)
+- `templates/`: 10 Figma Slides decks (example slides in `presentations/figma/`, links in `README.md`), 7 editable PowerPoint decks in `presentations/powerpoint/` (lorem ipsum filler text), 5 infographic sets and 9 poster sets (no text or logo) as PNG/JPG + vector PDFs. Open `templates/index.html` to browse; see its `README.md` for rules (make a copy of a Figma deck first, replace lorem ipsum, keep the logo as placed, RHM internal use only)
 - `components/`: React primitives (below)
 - `ui_kits/website/`: marketing site click-through
 - `SKILL.md`: agent skill entry
