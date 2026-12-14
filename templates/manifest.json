@@ -373,7 +373,8 @@
      "image": "infographics/infographic-block-tower/infographic-block-tower-01.png",
      "pdf": "infographics/infographic-block-tower/infographic-block-tower-01.pdf",
      "thumb": "infographics/infographic-block-tower/thumbs/infographic-block-tower-01.jpg",
-     "ratio": 1.0
+     "ratio": 1.0,
+     "graphic": "infographics/infographic-block-tower/graphics/infographic-block-tower-01.png"
     }
    ],
    "figma": "https://www.figma.com/design/GiZxjwIoAgf27R00VCRIit"
@@ -390,7 +391,8 @@
      "image": "infographics/infographic-project-progress/infographic-project-progress-01.png",
      "pdf": "infographics/infographic-project-progress/infographic-project-progress-01.pdf",
      "thumb": "infographics/infographic-project-progress/thumbs/infographic-project-progress-01.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-project-progress/graphics/infographic-project-progress-01.png"
     }
    ],
    "figma": "https://www.figma.com/design/hiFAozMbfepOUjx7jRTaL0"
@@ -407,28 +409,32 @@
      "image": "infographics/infographic-elements-kit/infographic-elements-kit-01.png",
      "pdf": "infographics/infographic-elements-kit/infographic-elements-kit-01.pdf",
      "thumb": "infographics/infographic-elements-kit/thumbs/infographic-elements-kit-01.jpg",
-     "ratio": 0.35
+     "ratio": 0.35,
+     "graphic": "infographics/infographic-elements-kit/graphics/infographic-elements-kit-01.png"
     },
     {
      "name": "infographic-elements-kit-02",
      "image": "infographics/infographic-elements-kit/infographic-elements-kit-02.png",
      "pdf": "infographics/infographic-elements-kit/infographic-elements-kit-02.pdf",
      "thumb": "infographics/infographic-elements-kit/thumbs/infographic-elements-kit-02.jpg",
-     "ratio": 0.349
+     "ratio": 0.349,
+     "graphic": "infographics/infographic-elements-kit/graphics/infographic-elements-kit-02.png"
     },
     {
      "name": "infographic-elements-kit-03",
      "image": "infographics/infographic-elements-kit/infographic-elements-kit-03.png",
      "pdf": "infographics/infographic-elements-kit/infographic-elements-kit-03.pdf",
      "thumb": "infographics/infographic-elements-kit/thumbs/infographic-elements-kit-03.jpg",
-     "ratio": 0.35
+     "ratio": 0.35,
+     "graphic": "infographics/infographic-elements-kit/graphics/infographic-elements-kit-03.png"
     },
     {
      "name": "infographic-elements-kit-04",
      "image": "infographics/infographic-elements-kit/infographic-elements-kit-04.png",
      "pdf": "infographics/infographic-elements-kit/infographic-elements-kit-04.pdf",
      "thumb": "infographics/infographic-elements-kit/thumbs/infographic-elements-kit-04.jpg",
-     "ratio": 0.349
+     "ratio": 0.349,
+     "graphic": "infographics/infographic-elements-kit/graphics/infographic-elements-kit-04.png"
     }
    ],
    "figma": "https://www.figma.com/design/3h4VVzB6u7VuxrxhXMnBrF"
@@ -445,140 +451,160 @@
      "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-01.png",
      "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-01.pdf",
      "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-01.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-challenges-strategy/graphics/infographic-challenges-strategy-01.png"
     },
     {
      "name": "infographic-challenges-strategy-02",
      "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-02.png",
      "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-02.pdf",
      "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-02.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-challenges-strategy/graphics/infographic-challenges-strategy-02.png"
     },
     {
      "name": "infographic-challenges-strategy-03",
      "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-03.png",
      "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-03.pdf",
      "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-03.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-challenges-strategy/graphics/infographic-challenges-strategy-03.png"
     },
     {
      "name": "infographic-challenges-strategy-04",
      "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-04.png",
      "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-04.pdf",
      "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-04.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-challenges-strategy/graphics/infographic-challenges-strategy-04.png"
     },
     {
      "name": "infographic-challenges-strategy-05",
      "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-05.png",
      "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-05.pdf",
      "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-05.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-challenges-strategy/graphics/infographic-challenges-strategy-05.png"
     },
     {
      "name": "infographic-challenges-strategy-06",
      "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-06.png",
      "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-06.pdf",
      "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-06.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-challenges-strategy/graphics/infographic-challenges-strategy-06.png"
     },
     {
      "name": "infographic-challenges-strategy-07",
      "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-07.png",
      "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-07.pdf",
      "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-07.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-challenges-strategy/graphics/infographic-challenges-strategy-07.png"
     },
     {
      "name": "infographic-challenges-strategy-08",
      "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-08.png",
      "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-08.pdf",
      "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-08.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-challenges-strategy/graphics/infographic-challenges-strategy-08.png"
     },
     {
      "name": "infographic-challenges-strategy-09",
      "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-09.png",
      "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-09.pdf",
      "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-09.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-challenges-strategy/graphics/infographic-challenges-strategy-09.png"
     },
     {
      "name": "infographic-challenges-strategy-10",
      "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-10.png",
      "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-10.pdf",
      "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-10.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-challenges-strategy/graphics/infographic-challenges-strategy-10.png"
     },
     {
      "name": "infographic-challenges-strategy-11",
      "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-11.png",
      "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-11.pdf",
      "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-11.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-challenges-strategy/graphics/infographic-challenges-strategy-11.png"
     },
     {
      "name": "infographic-challenges-strategy-12",
      "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-12.png",
      "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-12.pdf",
      "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-12.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-challenges-strategy/graphics/infographic-challenges-strategy-12.png"
     },
     {
      "name": "infographic-challenges-strategy-13",
      "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-13.png",
      "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-13.pdf",
      "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-13.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-challenges-strategy/graphics/infographic-challenges-strategy-13.png"
     },
     {
      "name": "infographic-challenges-strategy-14",
      "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-14.png",
      "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-14.pdf",
      "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-14.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-challenges-strategy/graphics/infographic-challenges-strategy-14.png"
     },
     {
      "name": "infographic-challenges-strategy-15",
      "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-15.png",
      "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-15.pdf",
      "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-15.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-challenges-strategy/graphics/infographic-challenges-strategy-15.png"
     },
     {
      "name": "infographic-challenges-strategy-16",
      "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-16.png",
      "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-16.pdf",
      "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-16.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-challenges-strategy/graphics/infographic-challenges-strategy-16.png"
     },
     {
      "name": "infographic-challenges-strategy-17",
      "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-17.png",
      "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-17.pdf",
      "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-17.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-challenges-strategy/graphics/infographic-challenges-strategy-17.png"
     },
     {
      "name": "infographic-challenges-strategy-18",
      "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-18.png",
      "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-18.pdf",
      "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-18.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-challenges-strategy/graphics/infographic-challenges-strategy-18.png"
     },
     {
      "name": "infographic-challenges-strategy-19",
      "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-19.png",
      "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-19.pdf",
      "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-19.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-challenges-strategy/graphics/infographic-challenges-strategy-19.png"
     },
     {
      "name": "infographic-challenges-strategy-20",
      "image": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-20.png",
      "pdf": "infographics/infographic-challenges-strategy/infographic-challenges-strategy-20.pdf",
      "thumb": "infographics/infographic-challenges-strategy/thumbs/infographic-challenges-strategy-20.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-challenges-strategy/graphics/infographic-challenges-strategy-20.png"
     }
    ],
    "figma": "https://www.figma.com/design/KLQBC6UYEofCukrAiRoqDV"
@@ -595,154 +621,176 @@
      "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-01.png",
      "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-01.pdf",
      "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-01.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-success-roadmap/graphics/infographic-success-roadmap-01.png"
     },
     {
      "name": "infographic-success-roadmap-02",
      "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-02.png",
      "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-02.pdf",
      "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-02.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-success-roadmap/graphics/infographic-success-roadmap-02.png"
     },
     {
      "name": "infographic-success-roadmap-03",
      "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-03.png",
      "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-03.pdf",
      "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-03.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-success-roadmap/graphics/infographic-success-roadmap-03.png"
     },
     {
      "name": "infographic-success-roadmap-04",
      "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-04.png",
      "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-04.pdf",
      "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-04.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-success-roadmap/graphics/infographic-success-roadmap-04.png"
     },
     {
      "name": "infographic-success-roadmap-05",
      "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-05.png",
      "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-05.pdf",
      "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-05.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-success-roadmap/graphics/infographic-success-roadmap-05.png"
     },
     {
      "name": "infographic-success-roadmap-06",
      "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-06.png",
      "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-06.pdf",
      "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-06.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-success-roadmap/graphics/infographic-success-roadmap-06.png"
     },
     {
      "name": "infographic-success-roadmap-07",
      "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-07.png",
      "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-07.pdf",
      "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-07.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-success-roadmap/graphics/infographic-success-roadmap-07.png"
     },
     {
      "name": "infographic-success-roadmap-08",
      "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-08.png",
      "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-08.pdf",
      "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-08.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-success-roadmap/graphics/infographic-success-roadmap-08.png"
     },
     {
      "name": "infographic-success-roadmap-09",
      "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-09.png",
      "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-09.pdf",
      "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-09.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-success-roadmap/graphics/infographic-success-roadmap-09.png"
     },
     {
      "name": "infographic-success-roadmap-10",
      "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-10.png",
      "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-10.pdf",
      "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-10.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-success-roadmap/graphics/infographic-success-roadmap-10.png"
     },
     {
      "name": "infographic-success-roadmap-11",
      "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-11.png",
      "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-11.pdf",
      "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-11.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-success-roadmap/graphics/infographic-success-roadmap-11.png"
     },
     {
      "name": "infographic-success-roadmap-12",
      "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-12.png",
      "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-12.pdf",
      "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-12.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-success-roadmap/graphics/infographic-success-roadmap-12.png"
     },
     {
      "name": "infographic-success-roadmap-13",
      "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-13.png",
      "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-13.pdf",
      "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-13.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-success-roadmap/graphics/infographic-success-roadmap-13.png"
     },
     {
      "name": "infographic-success-roadmap-14",
      "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-14.png",
      "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-14.pdf",
      "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-14.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-success-roadmap/graphics/infographic-success-roadmap-14.png"
     },
     {
      "name": "infographic-success-roadmap-15",
      "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-15.png",
      "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-15.pdf",
      "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-15.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-success-roadmap/graphics/infographic-success-roadmap-15.png"
     },
     {
      "name": "infographic-success-roadmap-16",
      "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-16.png",
      "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-16.pdf",
      "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-16.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-success-roadmap/graphics/infographic-success-roadmap-16.png"
     },
     {
      "name": "infographic-success-roadmap-17",
      "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-17.png",
      "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-17.pdf",
      "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-17.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-success-roadmap/graphics/infographic-success-roadmap-17.png"
     },
     {
      "name": "infographic-success-roadmap-18",
      "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-18.png",
      "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-18.pdf",
      "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-18.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-success-roadmap/graphics/infographic-success-roadmap-18.png"
     },
     {
      "name": "infographic-success-roadmap-19",
      "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-19.png",
      "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-19.pdf",
      "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-19.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-success-roadmap/graphics/infographic-success-roadmap-19.png"
     },
     {
      "name": "infographic-success-roadmap-20",
      "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-20.png",
      "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-20.pdf",
      "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-20.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-success-roadmap/graphics/infographic-success-roadmap-20.png"
     },
     {
      "name": "infographic-success-roadmap-21",
      "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-21.png",
      "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-21.pdf",
      "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-21.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-success-roadmap/graphics/infographic-success-roadmap-21.png"
     },
     {
      "name": "infographic-success-roadmap-22",
      "image": "infographics/infographic-success-roadmap/infographic-success-roadmap-22.png",
      "pdf": "infographics/infographic-success-roadmap/infographic-success-roadmap-22.pdf",
      "thumb": "infographics/infographic-success-roadmap/thumbs/infographic-success-roadmap-22.jpg",
-     "ratio": 1.778
+     "ratio": 1.778,
+     "graphic": "infographics/infographic-success-roadmap/graphics/infographic-success-roadmap-22.png"
     }
    ],
    "figma": "https://www.figma.com/design/iOCmAR29XMJ6a8KOEsK22O"

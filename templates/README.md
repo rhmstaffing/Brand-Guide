@@ -104,7 +104,7 @@ Every set is also an editable Figma file (last column). Make a copy before you e
 | Project progress infographic | 1 | `infographics/infographic-project-progress/` | 2097783416 | [Open](https://www.figma.com/design/hiFAozMbfepOUjx7jRTaL0) |
 | Success roadmap infographics | 22 | `infographics/infographic-success-roadmap/` | 1995861958 | [Open](https://www.figma.com/design/iOCmAR29XMJ6a8KOEsK22O) |
 
-Animated infographics are in `infographics/GIFs/`. Animated social and email graphics (Now Hiring posts, email banner, tagline) are in `social/GIFs/`.
+Each set folder also has a `graphics/` subfolder: the same infographics as clean graphics only, with no text and a clear (transparent) background, so you can add your own text and drop them on any slide or color. Animated infographics are in `infographics/GIFs/`. Animated social and email graphics (Now Hiring posts, email banner, tagline) are in `social/GIFs/`.
 
 ## Posters and covers
 
