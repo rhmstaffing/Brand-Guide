@@ -1,6 +1,6 @@
 # RHM templates
 
-88 ready-to-use image templates, plus editable Figma Slides decks, a Figma flyer and PowerPoint decks, rebranded from licensed Adobe Stock files with RHM colors, fonts and logo. Text is lorem ipsum placeholder copy. Open `index.html` in a browser to browse them all.
+88 ready-to-use image templates, plus editable Figma Slides decks, 6 Figma flyers and PowerPoint decks, rebranded from licensed Adobe Stock files with RHM colors, fonts and logo. Text is lorem ipsum placeholder copy. Open `index.html` in a browser to browse them all.
 
 ## What each template has
 
@@ -89,6 +89,11 @@ Editable flyer templates in Figma. Details and how-to in `flyers/README.md`.
 | Flyer | Size | Figma file | Preview |
 |---|---|---|---|
 | Recruiter hiring flyer | Letter | [Open](https://www.figma.com/design/pDALYbftNHxjrtXLqp12sP/RHM-Recruiter-Hiring-Flyer-Template) | `flyers/recruiter-hiring-flyer.jpg` |
+| College hiring event flyers | Letter | [Open](https://www.figma.com/design/gvyB6IyHl4ynsSvEHi5erY/College-Hiring-Event-Flyers) | `flyers/college-hiring-event.jpg` |
+| Job fair flyer | Half letter | [Open](https://www.figma.com/design/olHyH7dxchHNmDQpD6CMjl/Job-Fair-Flyer-Template) | `flyers/job-fair.jpg` |
+| Referral flyer (EN / ES) | Letter | [Open](https://www.figma.com/design/KeEl2GPTgeubAciIDl6Muh/RHM-Referral-Flyer--EN---ES-) | `flyers/referral-en-es.jpg` |
+| Referral program flyer | Letter | [Open](https://www.figma.com/design/HKOXgrGVCyTmy2FlNXw1ZZ/Referral-Program-Flyer-Template) | `flyers/referral-program.jpg` |
+| Lunch giveaway flyer | Letter | [Open](https://www.figma.com/design/5F6lemZCpO1WIKoTxRNsqH/RHM-Lunch-Giveaway-Flyer-Template) | `flyers/lunch-giveaway.jpg` |
 
 Make a copy first, fill in the text in the right panel, and never enter client locations.
 

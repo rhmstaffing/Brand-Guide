@@ -1101,6 +1101,41 @@
    "url": "https://www.figma.com/design/pDALYbftNHxjrtXLqp12sP/RHM-Recruiter-Hiring-Flyer-Template",
    "size": "letter",
    "preview": "flyers/recruiter-hiring-flyer.jpg"
+  },
+  {
+   "title": "College hiring event flyers",
+   "url": "https://www.figma.com/design/gvyB6IyHl4ynsSvEHi5erY/College-Hiring-Event-Flyers",
+   "size": "letter",
+   "preview": "flyers/college-hiring-event.jpg",
+   "about": "Two versions: dark and light. Entry level recruiter roles."
+  },
+  {
+   "title": "Job fair flyer",
+   "url": "https://www.figma.com/design/olHyH7dxchHNmDQpD6CMjl/Job-Fair-Flyer-Template",
+   "size": "half",
+   "preview": "flyers/job-fair.jpg",
+   "about": "English and Spanish. Date, time, jobs, benefits, QR to register."
+  },
+  {
+   "title": "Referral flyer (EN / ES)",
+   "url": "https://www.figma.com/design/KeEl2GPTgeubAciIDl6Muh/RHM-Referral-Flyer--EN---ES-",
+   "size": "letter",
+   "preview": "flyers/referral-en-es.jpg",
+   "about": "$50 gas card referral. Pages for Commercial and Tech, each in English and Spanish."
+  },
+  {
+   "title": "Referral program flyer",
+   "url": "https://www.figma.com/design/HKOXgrGVCyTmy2FlNXw1ZZ/Referral-Program-Flyer-Template",
+   "size": "letter",
+   "preview": "flyers/referral-program.jpg",
+   "about": "Bilingual on one page, with a QR code to the referral form."
+  },
+  {
+   "title": "Lunch giveaway flyer",
+   "url": "https://www.figma.com/design/5F6lemZCpO1WIKoTxRNsqH/RHM-Lunch-Giveaway-Flyer-Template",
+   "size": "letter",
+   "preview": "flyers/lunch-giveaway.jpg",
+   "about": "Free lunch for referrals. English and Spanish, recruiter contact cards and shifts."
   }
  ]
 }
