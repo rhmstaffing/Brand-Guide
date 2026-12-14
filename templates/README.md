@@ -54,6 +54,8 @@ Download from `presentations/powerpoint/`. Titles use Bahnschrift Condensed, hea
 
 | Deck | Slides | File |
 |---|---|---|
+| RHM slide library (dark) | 49 | [`RHM_Slide_Library_-_Dark.pptx`](presentations/powerpoint/RHM_Slide_Library_-_Dark.pptx) |
+| RHM slide library (light) | 49 | [`RHM_Slide_Library_-_Light.pptx`](presentations/powerpoint/RHM_Slide_Library_-_Light.pptx) |
 | RHM presentation template | 30 | [`RHM_Presentation_Template.pptx`](presentations/powerpoint/RHM_Presentation_Template.pptx) |
 | RHM infographics library | 79 | [`RHM_Infographics_Library.pptx`](presentations/powerpoint/RHM_Infographics_Library.pptx) |
 | Template 002 | 11 | [`Template_002.pptx`](presentations/powerpoint/Template_002.pptx) |

@@ -751,6 +751,20 @@
  "figma_presentations_folder": "https://www.figma.com/files/team/1580635102958854273/folder/710258013",
  "powerpoint": [
   {
+   "name": "RHM_Slide_Library_-_Light",
+   "title": "RHM slide library (light)",
+   "slides": 49,
+   "file": "presentations/powerpoint/RHM_Slide_Library_-_Light.pptx",
+   "cover": "presentations/powerpoint/covers/RHM_Slide_Library_-_Light.jpg"
+  },
+  {
+   "name": "RHM_Slide_Library_-_Dark",
+   "title": "RHM slide library (dark)",
+   "slides": 49,
+   "file": "presentations/powerpoint/RHM_Slide_Library_-_Dark.pptx",
+   "cover": "presentations/powerpoint/covers/RHM_Slide_Library_-_Dark.jpg"
+  },
+  {
    "name": "RHM_Presentation_Template",
    "title": "RHM presentation template",
    "slides": 30,
