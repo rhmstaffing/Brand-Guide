@@ -23,6 +23,7 @@ Everything you need to make on-brand RHM work: logo, colors, fonts, icons, backg
 | `tools/` | Scripts that make icons, QR codes and the animated GIFs |
 | `docs/` | Notes on keeping this repo and the Claude design system in sync |
 | `SKILL.md` | Entry point for AI tools |
+| `skills/` | Extra AI skills: `glass-design` (RHM glass look, color conversion, Liquid Glass kit, links to every glass file in GitHub and SharePoint) |
 
 ---
 
@@ -190,6 +191,7 @@ Heavy contrast only, or a camera won't read it: Navy, Blue or Ink on plain white
 - `components/`: React primitives (below)
 - `ui_kits/website/`: marketing site click-through
 - `SKILL.md`: agent skill entry
+- `skills/glass-design/SKILL.md`: glass design skill
 
 ### Components
 
