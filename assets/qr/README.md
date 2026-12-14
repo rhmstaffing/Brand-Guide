@@ -23,7 +23,9 @@ Examples: `rhm-qr-example-navy.png`, `rhm-qr-example-blue.png`, `rhm-qr-example-
 
 ## Make one
 
-`tools/make_qr.py` draws a code in this style. Example, from the `tools/` folder:
+**On your own, no code:** use [QR Code Monkey](https://www.qrcode-monkey.com/). Pick square body and square eye shapes, one allowed color from the rules above, and no logo. Download as PNG or SVG, then test-scan it.
+
+**With code:** `tools/make_qr.py` draws a code in this style. Example, from the `tools/` folder:
 
 ```
 pip install qrcode cairocffi
