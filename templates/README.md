@@ -61,6 +61,23 @@ Download from `presentations/powerpoint/`. Titles use Bahnschrift Condensed, hea
 | Template 006 | 22 | [`Template_006.pptx`](presentations/powerpoint/Template_006.pptx) |
 | Template 010 (business plan) | 20 | [`Template_010.pptx`](presentations/powerpoint/Template_010.pptx) |
 | Template 011 (quarterly business review) | 19 | [`Template_011.pptx`](presentations/powerpoint/Template_011.pptx) |
+| Template 000 | 20 | [`Template_000.pptx`](presentations/powerpoint/Template_000.pptx) |
+| Template 001 | 11 | [`Template_001.pptx`](presentations/powerpoint/Template_001.pptx) |
+| Template 003 | 7 | [`Template_003.pptx`](presentations/powerpoint/Template_003.pptx) |
+| Template 004 | 2 | [`Template_004.pptx`](presentations/powerpoint/Template_004.pptx) |
+| Template 007 | 32 | [`Template_007.pptx`](presentations/powerpoint/Template_007.pptx) |
+| Template 008 | 12 | [`Template_008.pptx`](presentations/powerpoint/Template_008.pptx) |
+| Comparison deck | 20 | [`Comparison_Deck_RHM.pptx`](presentations/powerpoint/Comparison_Deck_RHM.pptx) |
+| Corporate overview | 20 | [`Corporate_Overview_RHM.pptx`](presentations/powerpoint/Corporate_Overview_RHM.pptx) |
+| Business presentation (dark) | 20 | [`Business_Presentation_RHM.pptx`](presentations/powerpoint/Business_Presentation_RHM.pptx) |
+| Business analysis | 20 | [`RHM_Business_Analysis_Deck.pptx`](presentations/powerpoint/RHM_Business_Analysis_Deck.pptx) |
+| Business pitch | 20 | [`RHM_Business_Pitch_Deck.pptx`](presentations/powerpoint/RHM_Business_Pitch_Deck.pptx) |
+| AI and tech | 20 | [`RHM_AI_and_Tech_Deck.pptx`](presentations/powerpoint/RHM_AI_and_Tech_Deck.pptx) |
+| Infographic: block tower | 1 | [`RHM_Infographics_-_Block_Tower.pptx`](presentations/powerpoint/RHM_Infographics_-_Block_Tower.pptx) |
+| Infographic: challenges and strategy | 20 | [`RHM_Infographics_-_Challenges_and_Strategy.pptx`](presentations/powerpoint/RHM_Infographics_-_Challenges_and_Strategy.pptx) |
+| Infographic: elements kit | 4 | [`RHM_Infographics_-_Elements_Kit.pptx`](presentations/powerpoint/RHM_Infographics_-_Elements_Kit.pptx) |
+| Infographic: project progress | 1 | [`RHM_Infographics_-_Project_Progress.pptx`](presentations/powerpoint/RHM_Infographics_-_Project_Progress.pptx) |
+| Infographic: success roadmap | 22 | [`RHM_Infographics_-_Success_Roadmap.pptx`](presentations/powerpoint/RHM_Infographics_-_Success_Roadmap.pptx) |
 
 
 ## Flyers

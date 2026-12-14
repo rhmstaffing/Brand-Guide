@@ -800,6 +800,125 @@
    "file": "presentations/powerpoint/Template_011.pptx",
    "cover": "presentations/powerpoint/covers/Template_011.jpg",
    "about": "Quarterly business review"
+  },
+  {
+   "name": "Template_000",
+   "title": "Template 000",
+   "slides": 20,
+   "file": "presentations/powerpoint/Template_000.pptx",
+   "cover": "presentations/powerpoint/covers/Template_000.jpg"
+  },
+  {
+   "name": "Template_001",
+   "title": "Template 001",
+   "slides": 11,
+   "file": "presentations/powerpoint/Template_001.pptx",
+   "cover": "presentations/powerpoint/covers/Template_001.jpg"
+  },
+  {
+   "name": "Template_003",
+   "title": "Template 003",
+   "slides": 7,
+   "file": "presentations/powerpoint/Template_003.pptx",
+   "cover": "presentations/powerpoint/covers/Template_003.jpg"
+  },
+  {
+   "name": "Template_004",
+   "title": "Template 004",
+   "slides": 2,
+   "file": "presentations/powerpoint/Template_004.pptx",
+   "cover": "presentations/powerpoint/covers/Template_004.jpg"
+  },
+  {
+   "name": "Template_007",
+   "title": "Template 007",
+   "slides": 32,
+   "file": "presentations/powerpoint/Template_007.pptx",
+   "cover": "presentations/powerpoint/covers/Template_007.jpg"
+  },
+  {
+   "name": "Template_008",
+   "title": "Template 008",
+   "slides": 12,
+   "file": "presentations/powerpoint/Template_008.pptx",
+   "cover": "presentations/powerpoint/covers/Template_008.jpg"
+  },
+  {
+   "name": "Comparison_Deck_RHM",
+   "title": "Comparison deck",
+   "slides": 20,
+   "file": "presentations/powerpoint/Comparison_Deck_RHM.pptx",
+   "cover": "presentations/powerpoint/covers/Comparison_Deck_RHM.jpg"
+  },
+  {
+   "name": "Corporate_Overview_RHM",
+   "title": "Corporate overview",
+   "slides": 20,
+   "file": "presentations/powerpoint/Corporate_Overview_RHM.pptx",
+   "cover": "presentations/powerpoint/covers/Corporate_Overview_RHM.jpg"
+  },
+  {
+   "name": "Business_Presentation_RHM",
+   "title": "Business presentation (dark)",
+   "slides": 20,
+   "file": "presentations/powerpoint/Business_Presentation_RHM.pptx",
+   "cover": "presentations/powerpoint/covers/Business_Presentation_RHM.jpg"
+  },
+  {
+   "name": "RHM_Business_Analysis_Deck",
+   "title": "Business analysis",
+   "slides": 20,
+   "file": "presentations/powerpoint/RHM_Business_Analysis_Deck.pptx",
+   "cover": "presentations/powerpoint/covers/RHM_Business_Analysis_Deck.jpg"
+  },
+  {
+   "name": "RHM_Business_Pitch_Deck",
+   "title": "Business pitch",
+   "slides": 20,
+   "file": "presentations/powerpoint/RHM_Business_Pitch_Deck.pptx",
+   "cover": "presentations/powerpoint/covers/RHM_Business_Pitch_Deck.jpg"
+  },
+  {
+   "name": "RHM_AI_and_Tech_Deck",
+   "title": "AI and tech",
+   "slides": 20,
+   "file": "presentations/powerpoint/RHM_AI_and_Tech_Deck.pptx",
+   "cover": "presentations/powerpoint/covers/RHM_AI_and_Tech_Deck.jpg"
+  },
+  {
+   "name": "RHM_Infographics_-_Block_Tower",
+   "title": "Infographic: block tower",
+   "slides": 1,
+   "file": "presentations/powerpoint/RHM_Infographics_-_Block_Tower.pptx",
+   "cover": "presentations/powerpoint/covers/RHM_Infographics_-_Block_Tower.jpg"
+  },
+  {
+   "name": "RHM_Infographics_-_Challenges_and_Strategy",
+   "title": "Infographic: challenges and strategy",
+   "slides": 20,
+   "file": "presentations/powerpoint/RHM_Infographics_-_Challenges_and_Strategy.pptx",
+   "cover": "presentations/powerpoint/covers/RHM_Infographics_-_Challenges_and_Strategy.jpg"
+  },
+  {
+   "name": "RHM_Infographics_-_Elements_Kit",
+   "title": "Infographic: elements kit",
+   "slides": 4,
+   "file": "presentations/powerpoint/RHM_Infographics_-_Elements_Kit.pptx",
+   "cover": "presentations/powerpoint/covers/RHM_Infographics_-_Elements_Kit.jpg"
+  },
+  {
+   "name": "RHM_Infographics_-_Project_Progress",
+   "title": "Infographic: project progress",
+   "slides": 1,
+   "file": "presentations/powerpoint/RHM_Infographics_-_Project_Progress.pptx",
+   "cover": "presentations/powerpoint/covers/RHM_Infographics_-_Project_Progress.jpg"
+  },
+  {
+   "name": "RHM_Infographics_-_Success_Roadmap",
+   "title": "Infographic: success roadmap",
+   "slides": 22,
+   "file": "presentations/powerpoint/RHM_Infographics_-_Success_Roadmap.pptx",
+   "cover": "presentations/powerpoint/covers/RHM_Infographics_-_Success_Roadmap.jpg"
   }
  ],
  "figma_slides": [
