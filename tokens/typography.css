@@ -1,8 +1,12 @@
 :root{
---font-title:"RHM Title","Oswald","Arial Narrow",sans-serif;
---font-display:"Josefin Sans","Futura","Century Gothic",sans-serif;
+--font-title:"RHM Title","Bahnschrift SemiBold Condensed","Bahnschrift Condensed","Oswald","Arial Narrow",sans-serif;
+--font-display:"Josefin Sans","Century Gothic","Futura",sans-serif;
 --font-body:"Google Sans","Segoe UI",system-ui,sans-serif;
---font-subtitle:"RHM Subtitle","RHM Title","Arial Narrow",sans-serif; /* reserved for TA / internal hiring (TA may also use all other brand fonts): big numbers + loud subtitles */
+--font-subtitle:"RHM Subtitle","RHM Title","Bahnschrift SemiBold Condensed","Arial Narrow",sans-serif; /* reserved for TA / internal hiring (TA may also use all other brand fonts): big numbers + loud subtitles */
+/* Microsoft fonts: for Word, PowerPoint, Excel, Outlook and Teams. Already on every Windows PC with Office; files are NOT in this public repo (Microsoft license). */
+--font-office-title:"Bahnschrift SemiBold Condensed","Bahnschrift Condensed","Arial Narrow",sans-serif; /* stands in for RHM Title */
+--font-office-heading:"Century Gothic","Futura",sans-serif; /* stands in for Josefin Sans */
+--font-office-body:"Segoe UI",system-ui,sans-serif; /* stands in for Google Sans */
 --fs-stat:96px;
 
 --fs-hero:72px;

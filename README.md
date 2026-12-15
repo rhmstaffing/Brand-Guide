@@ -14,7 +14,7 @@ Everything you need to make on-brand RHM work: logo, colors, fonts, icons, backg
 | `assets/photos/` | Licensed Adobe Stock photos |
 | `assets/motion/` | The animated line ribbon (`line-wave.js`), animated design elements in `GIFs/`, and `gif-gallery.html`, which plays all 81 RHM GIFs. Every kind of asset has its GIFs in a `GIFs` subfolder: `assets/backgrounds/GIFs/`, `assets/icons/GIFs/`, `assets/logo/GIFs/`, `templates/infographics/GIFs/`, `templates/social/GIFs/` |
 | `assets/reference/` | Original palette sheet and the repo thumbnail |
-| `fonts/` | RHM Title, RHM Subtitle, Josefin Sans, Google Sans |
+| `fonts/` | RHM Title, RHM Subtitle, Josefin Sans, Google Sans. The Microsoft fonts (Bahnschrift, Century Gothic, Segoe UI) are listed in the Type section but their files are not here |
 | `tokens/` + `styles.css` | Colors, type, spacing and effects as CSS |
 | `guidelines/` | Visual rule pages: brand, colors, type, spacing, content and audiences |
 | `templates/` | Figma Slides and PowerPoint decks, the Figma recruiter hiring flyer, infographics, posters, social GIFs and the client one-pager. Open `templates/index.html` to browse |
@@ -121,6 +121,18 @@ All uploaded to this project (now sorted into `assets/`, `fonts/` and `tokens/`)
 - **RHM Subtitle** (`--font-subtitle`, regular + italic): **reserved for TA / internal hiring.** Big stat numbers ("$0 cap", "0-1 yrs") and loud attention-grabbing subtitles. Not for client or contractor pieces.
 - **Who uses what:** client and contractor pieces use RHM Title, Josefin Sans and Google Sans. TA / internal hiring can use **all four**: RHM Title, Josefin Sans, Google Sans and RHM Subtitle.
 
+**Microsoft fonts.** Use these when the brand fonts aren't installed or can't be embedded: Word, PowerPoint, Excel, Outlook, Teams posts, and any file sent to someone outside marketing.
+
+| Brand font | Microsoft font | Token | Keep the same rules |
+| --- | --- | --- | --- |
+| RHM Title | **Bahnschrift SemiBold Condensed** | `--font-office-title` | Caps only, hero headlines and big statements, tracking 0.03 to 0.04em |
+| Josefin Sans | **Century Gothic Bold** | `--font-office-heading` | Section headings, eyebrows, card titles |
+| Google Sans | **Segoe UI** | `--font-office-body` | Body, UI, buttons, forms |
+
+- Sizes, colors and casing rules stay the same as the brand fonts.
+- These names are also second in each brand font stack (`--font-title`, `--font-display`, `--font-body`), so web pages fall back to them automatically.
+- Every Windows PC with Office already has these fonts. The font files are **not** in this repo because it's public and they are Microsoft-licensed. The files are kept in the RHM Claude design system ("RHM Staffing Solutions"), which only RHM can open. Don't upload them here.
+
 **Backgrounds.** Heroes and feature bands use full-bleed **grain gradient photos** (navy to cobalt to sky, heavy film grain) from `assets/backgrounds/`. Always add `--gradient-protect` (ink to transparent, left to right) over them so white text passes contrast. **Line-wave art** (`assets/lines/`) is the signature motif: fine parallel lines forming ribbons. White waves on dark at 30 to 50% opacity, blue waves on white or light gray at \~35%. Center them behind body text, never show edges of the lines. **Glass** textures (fluted, pixel glass) suit the Careers page and dark bands. White sections alternate with `--surface-subtle` gray. No hand-drawn illustration, no patterns other than the line waves.
 
 **Edges (hard rule).** Lines, soft blobs and fluid shapes never show a cut edge. Either run them edge to edge off the document (bleed past every side they touch) or fade them out with `--mask-fade-edges`, `--mask-fade-x` or `--mask-fade-y` (classes `.rhm-fade-edges`, `.rhm-fade-x`, `.rhm-fade-y`). A visible rectangle edge on a wave or blob is always wrong.
@@ -173,7 +185,7 @@ Heavy contrast only, or a camera won't read it: Navy, Blue or Ink on plain white
 
 - `styles.css`: entry point (imports only)
 - `tokens/`: `fonts.css`, `colors.css`, `typography.css`, `spacing.css`, `base.css`, `glass.css`
-- `fonts/`: RHM_Title, RHM Subtitle (regular + italic), Josefin Sans, Google Sans (TTF)
+- `fonts/`: RHM_Title, RHM Subtitle (regular + italic), Josefin Sans, Google Sans (TTF). Microsoft fonts (Bahnschrift, Century Gothic, Segoe UI) are tokens only, no files
 - `assets/motion/line-wave.js`: `<rhm-line-wave>` animated line ribbon (signature loop)
 - `GIFs/` subfolders: 81 looping GIFs next to the static files of the same kind (backgrounds, icons, logo, design elements in `assets/motion/GIFs/`, infographics, social and email graphics in `templates/social/GIFs/`); full list and usage in `assets/motion/GIFs/README.md`
 - `tokens/effects.css`: parallelogram clips, edge-fade masks, loop keyframes + utility classes
