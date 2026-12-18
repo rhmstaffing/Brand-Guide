@@ -198,6 +198,7 @@ Heavy contrast only, or a camera won't read it: Navy, Blue or Ink on plain white
 - `assets/qr/`: QR code rules and examples (dark on white, or white on Navy or Ink; never Sky)
 - `tools/`: `make_icons.py`, `icon_list.py`, `make_qr.py`
 - `guidelines/`: specimen cards (colors, type, spacing, brand, content, icons) + `content/audiences.md` persona messaging guide
+- `guidelines/content/offices.md`: every office address and phone. **Sales documents default to the corporate office: 2301 W 22nd St, Suite 300, Oak Brook, IL 60523, (630) 613-8285**
 - `templates/client-one-pager/`: letter-size client one-pager for AEs, persona switch in Tweaks
 - `templates/`: 10 Figma Slides decks (example slides in `presentations/figma/`, links in `README.md`), 26 editable PowerPoint decks in `templates/presentations/powerpoint/` (lorem ipsum filler text), 5 infographic sets and 9 poster sets (no text or logo) as PNG/JPG + vector PDFs. Open `templates/index.html` to browse; see its `README.md` for rules (make a copy of a Figma deck first, replace lorem ipsum, keep the logo as placed, RHM internal use only)
 - `components/`: React primitives (below)
